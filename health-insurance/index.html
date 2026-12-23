@@ -1,0 +1,24 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 국민건강보험료가 대략 얼마인지 계산하는 무료 계산기"><meta property="og:description" content="일본 국민건강보험료가 대략 얼마인지 계산하는 무료 계산기"><meta property="og:type" content="website"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일본 국민건강보험료 계산기</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 6px}.sub{color:#5b657a;margin:0 0 18px;line-height:1.55}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 28px #1b2a4a12}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-size:13px;font-weight:700;color:#3d4a63;display:block}small{display:block;font-weight:400;color:#7a8499;margin-top:2px}input,select{width:100%;margin-top:6px;padding:12px;border:1px solid #ccd5e6;border-radius:11px;font-size:17px;background:#fbfcff}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:#2457e6;color:#fff;width:100%;margin-top:14px}.total{font-size:32px;font-weight:900}.badge{display:inline-block;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}.ok{background:#e6f7ec;color:#14743c}.warn{background:#fff3d6;color:#8a5a00}.bad{background:#ffe7e7;color:#b42318}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0f7}.item p{margin:3px 0 0;color:#68738a;font-size:13px;line-height:1.45}.amt{white-space:nowrap;font-weight:800}.note{font-size:12px;color:#7a8499;line-height:1.6}.slot{border:1.5px dashed #c6cfe2;border-radius:12px;padding:14px;color:#7a8499;text-align:center;font-size:13px}textarea{width:100%;min-height:130px;border:1px solid #ccd5e6;border-radius:12px;padding:12px;font:inherit;line-height:1.6;background:#fbfcff}.ghost{background:#edf1fb;color:#2457e6}</style></head><body><main><h1>일본 국민건강보험료 계산기</h1><p class="sub">내년 건강보험료가 대략 얼마인지 계산해요.</p><section class="card"><div class="grid" id="fields"></div><button class="primary" onclick="calc()">보험료 계산하기</button><p class="note">회사 보험이 아닌 국민건강보험 기준, 후쿠오카시 요율로 대략 계산해요.</p></section>
+<section class="card" id="result" hidden><div id="verdict"></div><div class="total" id="total"></div><div id="items"></div></section>
+<section class="card"><h2>일본 생활 준비</h2><div class="slot">제휴 링크 자리 (해외송금 · eSIM) — 반응 확인 후 연결 예정</div></section></main><script>const F=[["income","전년도 연수입 (엔)","급여 총액 기준",3000000],["people","가입 인원 (명)","본인 포함",1]];
+const $=id=>document.getElementById(id);
+$("fields").innerHTML=F.map(([id,l,h,v])=>`<label>${l}<small>${h}</small><input id="${id}" type="number" inputmode="numeric" min="0" value="${v}"></label>`).join("");
+const yen=n=>"¥"+Math.round(n).toLocaleString("ja-JP");
+function deduction(i){if(i<=1625000)return 550000;if(i<=1800000)return i*0.4-100000;if(i<=3600000)return i*0.3+80000;if(i<=6600000)return i*0.2+440000;if(i<=8500000)return i*0.1+1100000;return 1950000;}
+function calc(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));
+const base=Math.max(0,v.income-deduction(v.income)-430000);
+let rate=0.0996, per=27080, flat=31780;
+let annual=base*rate+per*v.people+flat;
+let discount="없음";
+if(base<=430000){annual=base*rate+per*v.people*0.3+flat*0.3;discount="7할 경감";}
+else if(base<=430000+295000*v.people){annual=base*rate+per*v.people*0.5+flat*0.5;discount="5할 경감";}
+else if(base<=430000+545000*v.people){annual=base*rate+per*v.people*0.8+flat*0.8;discount="2할 경감";}
+$("result").hidden=false;
+$("verdict").innerHTML='<span class="badge warn">추정치</span>';
+$("total").textContent="연간 약 "+yen(annual);
+$("items").innerHTML=[
+["월평균",yen(annual/12),"10회 분납이면 한 번에 약 "+yen(annual/10)],
+["경감 적용",discount,"소득이 낮으면 균등할·평등할이 깎여요"],
+["주의","지자체마다 달라요","요율은 후쿠오카시 기준 대략치예요. 정확한 금액은 구청 고지서가 기준이에요."]]
+.map(([n,a,m])=>`<div class="item"><div><b>${n}</b><p>${m}</p></div><div class="amt">${a}</div></div>`).join("");
+$("result").scrollIntoView({behavior:"smooth"});}</script></body></html>
