@@ -6,14 +6,14 @@ $("fields").innerHTML=F.map(([id,l,h,v])=>`<label>${l}<small>${h}</small><input 
 const yen=n=>"¥"+Math.round(n).toLocaleString("ja-JP");
 function calc(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));
 const hourly=v.hours>0?v.base/v.hours:0;
-const otPay=hourly*1.25*v.ot, nightPay=hourly*0.25*v.night, holPay=hourly*1.35*v.holiday;
+const otPay=hourly*(1.25*Math.min(v.ot,60)+1.50*Math.max(0,v.ot-60)), nightPay=hourly*0.25*v.night, holPay=hourly*1.35*v.holiday;
 const total=otPay+nightPay+holPay; const diff=total-v.paid;
 $("result").hidden=false;
-$("verdict").innerHTML=v.paid>0?(diff>1000?'<span class="badge bad">부족해 보여요</span>':'<span class="badge ok">적정해 보여요</span>'):'<span class="badge warn">명세서 금액을 넣으면 비교해요</span>';
+$("verdict").innerHTML=v.paid>0?(diff>0?'<span class="badge bad">부족해 보여요</span>':'<span class="badge ok">적정해 보여요</span>'):'<span class="badge warn">명세서 금액을 넣으면 비교해요</span>';
 $("total").textContent="법정 기준 "+yen(total);
 $("items").innerHTML=[
 ["시간당 임금",yen(hourly),"기본급 ÷ 월 소정근로시간"],
-["잔업수당 (1.25배)",yen(otPay),`${v.ot}시간 기준`],
+["잔업수당 (1.25배, 60시간 초과분 1.50배)",yen(otPay),`${v.ot}시간 기준`],
 ["심야 할증 (+0.25배)",yen(nightPay),`${v.night}시간 기준. 잔업과 겹치면 합산돼요.`],
 ["휴일수당 (1.35배)",yen(holPay),`${v.holiday}시간 기준`],
 ["명세서와 차이",yen(Math.abs(diff)),v.paid>0?(diff>0?"법정 기준보다 적게 받았어요. 고정잔업대(みなし残業) 포함 계약인지 확인하세요.":"법정 기준 이상 받았어요."):"명세서 잔업수당을 넣으면 차이를 보여줘요."]]
