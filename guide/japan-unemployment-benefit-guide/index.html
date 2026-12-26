@@ -1,0 +1,192 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 퇴사 후 雇用保険 基本手当(실업급여)의 수급 자격(2년 12개월 vs 1년 6개월), 賃金日額·基本手当日額 계산과 令和8年8月1日 개정 상한(7,450·8,270·9,110·7,830엔)·하한 2,562엔, 所定給付日数 표(일반 90~150일, 회사 사정 90~330일), 2025년 4월 개정 자기사정 給付制限 1개월과 예외 3개월, ハローワーク 절차, 非自発的失業者 국보 경감 연계, /unemployment/ 계산기의 한계를 공식 자료로 정리합니다."><meta property="og:title" content="일본 퇴사 후 실업급여(雇用保険) 조건·수급일수·금액 미리 계산 (2026)"><meta property="og:description" content="일본 퇴사 후 雇用保険 基本手当(실업급여)의 수급 자격(2년 12개월 vs 1년 6개월), 賃金日額·基本手当日額 계산과 令和8年8月1日 개정 상한(7,450·8,270·9,110·7,830엔)·하한 2,562엔, 所定給付日数 표(일반 90~150일, 회사 사정 90~330일), 2025년 4월 개정 자기사정 給付制限 1개월과 예외 3개월, ハローワーク 절차, 非自発的失業者 국보 경감 연계, /unemployment/ 계산기의 한계를 공식 자료로 정리합니다."><meta property="og:type" content="article"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://brother-jong.github.io/guide/japan-unemployment-benefit-guide/"><title>일본 퇴사 후 실업급여(雇用保険) 조건·수급일수·금액 미리 계산 (2026)</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px;line-height:1.75}h1{font-size:27px;line-height:1.35}h2{font-size:21px;margin-top:34px}h3{font-size:17px;margin-top:24px}a{color:#2457e6;word-break:break-all}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #e2e7f2;padding:8px;text-align:left;vertical-align:top}th{background:#eef2fb}pre{background:#172033;color:#fff;padding:14px;border-radius:12px;white-space:pre-wrap;font-size:14px;line-height:1.6}code{background:#edf1fb;padding:1px 5px;border-radius:5px}.cta{display:block;background:#2457e6;color:#fff;text-align:center;padding:14px;border-radius:12px;font-weight:800;text-decoration:none;margin:18px 0}.note{font-size:12px;color:#7a8499}.back{font-size:14px}blockquote{margin:14px 0;padding:12px 14px;background:#eef2fb;border-radius:12px}</style></head><body><main><p class="back"><a href="/">← 일본 생활 도구 모음</a> · <a href="/guide/">안내 글 목록</a></p><article class="card"><h1>일본 퇴사 후 실업급여(雇用保険) 조건·수급일수·금액 미리 계산 (2026)</h1>
+<p>결론부터 말하면, 일본의 雇用保険 基本手当(실업급여)은 <strong>① 離職前 2년間に 被保険者期間이 통산 12개월 이상</strong>(倒産·解雇 등 特定受給資格者, 계약 갱신 거부 등 特定理由離職者는 <strong>離職前 1년에 6개월 이상</strong>)일 때 받을 수 있고, <strong>② 금액은 離職前 6개월 임금 총액 ÷ 180 = 賃金日額에 給付率을 곱한 基本手当日額</strong>(令和8年8月1일~ 상한: <strong>30세 미만 7,450엔 / 30세 이상 45세 미만 8,270엔 / 45세 이상 60세 미만 9,110엔 / 60세 이상 65세 미만 7,830엔</strong>, 하한 <strong>2,562엔</strong>), <strong>③ 수급 일수는 一般(자기사정·정년 등) 90·120·150일, 회사 사정(特定受給資格者 등)은 나이·기간에 따라 90~330일</strong>입니다. (근거: ハローワーク「基本手当について」, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a> / ハローワーク「基本手当の所定給付日数」, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html</a> / 厚生労働省「雇用保険の基本手当日額の変更」令和8年7月31日, <a href="https://www.mhlw.go.jp/stf/newpage_74837.html">https://www.mhlw.go.jp/stf/newpage_74837.html</a>)</p>
+<a class="cta" href="/unemployment/">관련 계산 도구 바로 쓰기</a>
+<p><strong>給付制限은 2025년 4월 1일 이후 퇴직자부터 자기사정 퇴직도 원칙 1개월</strong>입니다(待期 7일 후 1개월; 5년 내 자기사정 퇴직으로 수급자격 결정을 2회 이상 받은 경우=이번이 3회째 이상이면 3개월, 重責解雇 3개월). <strong>오래된 글의 &quot;자기사정은 약 2개월 뒤부터&quot;는 2025년 3월 31일 이전 퇴직 기준</strong>이므로 더 이상 그대로 쓰면 안 됩니다. (근거: 厚生労働省「令和７年４月以降に教育訓練等を受ける場合、給付制限が解除され、基本手当を受給できます」, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日), <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a>)</p>
+<p>예: 30세·월급 25만 엔·자기사정·피보험자 기간 3년이면 賃金日額 8,333엔 → 基本手当日額 <strong>5,775엔</strong> × 90일 = <strong>519,750엔</strong>. 같은 조건이 회사 사정(特定受給資格者)이면 90일이 아니라 <strong>150일</strong>로 <strong>866,250엔</strong>입니다(35세라면 150일). 월급 30만 엔·35세·회사사정·3년이면 6,307엔 × 150일 = <strong>946,050엔</strong>입니다. (아래 7절 계산 예시·<code>_verify_13_15.py</code> 검산)</p>
+<p><code>/unemployment/</code>(일본 실업급여 예상기)는 <strong>가입 기간·월급·나이·그만둔 이유</strong> 4칸으로 계산합니다. 令和8年8月1日 기준 연령별 상한·하한과 80~50% 逓減 給付率, 회사 사정일 때의 所定給付日数 표, 자기 사정 퇴직의 원칙 1개월 제한 문구를 반영했습니다. (자세한 한계는 8절)</p>
+<p>이 글은 2026년 12월 26일 기준으로 확인한 厚生労働省·ハローワーク·e-Gov 공개 자료를 정리한 참고 자료이며 법률·노무 자문이 아닙니다. 실제 수급 자격·일수·금액은 <strong>ハローワーク의 결정</strong>이 기준입니다.</p>
+<h2>1. 실업급여(基本手当) 수급 자격 — 2년 12개월 vs 1년 6개월</h2>
+<div class="tbl"><table><thead><tr><th>구분</th><th>필요한 被保険者期間</th><th>給付制限</th><th>所定給付日数</th></tr></thead><tbody>
+<tr><td><strong>一般</strong>(자기사정·정년·계약기간 만료 등)</td><td>離職日 以前 <strong>2년간</strong> 통산 <strong>12개월 이상</strong></td><td>자기사정: 원칙 1개월 (예외 3개월)</td><td>90·120·150일</td></tr>
+<tr><td><strong>特定受給資格者</strong>(倒産·解雇·雇止め 등)</td><td>離職日 以前 <strong>1년간</strong> 통산 <strong>6개월 이상</strong></td><td><strong>없음</strong></td><td>90~330일(나이·기간별)</td></tr>
+<tr><td><strong>特定理由離職者</strong>(계약 갱신 거부 등 やむを得ない 이유)</td><td>離職日 以前 <strong>1년간</strong> 통산 <strong>6개월 이상</strong></td><td><strong>없음</strong></td><td>特定受給資格者와 같은 日数가 적용되는 경우 있음(아래 3절)</td></tr>
+<tr><td>就職困難者(장애자 등)</td><td>一般과 동일(2년간 12개월 이상; 特定受給資格者 등은 1년간 6개월 이상)</td><td>퇴직 사유에 따름</td><td>150~360일</td></tr>
+</tbody></table></div>
+<p>(근거: ハローワーク「基本手当について」受給要件, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a> / 厚生労働省「Q&amp;A~労働者の皆様へ(基本手当、再就職手当)~」Q2, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日) p.10, <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a> / 雇用保険法 第13条, <a href="https://laws.e-gov.go.jp/law/349AC0000000116">https://laws.e-gov.go.jp/law/349AC0000000116</a>)</p>
+<h3>被保険者期間 계산 기준</h3>
+<ul>
+<li>離職日부터 <strong>1개월씩 거슬러 구분한 기간</strong>에 <strong>賃金支払の基礎となった日数が 11日 이상</strong>이면 1개월로 셉니다. 11일 이상인 달이 12개월이 안 되는 경우에는 <strong>賃金支払の基礎となった時間数이 80시간 이상</strong>인 달을 1개월로 셉니다. (근거: ハローワーク「基本手当について」補足2, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a> / 雇用保険法 第14条, <a href="https://laws.e-gov.go.jp/law/349AC0000000116">https://laws.e-gov.go.jp/law/349AC0000000116</a>)</li>
+<li>1개월로 구분하고 남은 1개월 미만 기간이 <strong>15일 이상이고 그 기간에 賃金支払日数이 11일 이상</strong>이면 <strong>2분의 1개월</strong>로 계산합니다. (근거: 厚生労働省 Q&amp;A Q2 ※2, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a> / 雇用保険法 第14条第1項ただし書)</li>
+<li>過去에 基本手当(再就職手当 등 포함) 또는 特例一時金을 받은 적이 있으면 <strong>그 지급 후의 被保険者期間만</strong> 셉니다. (근거: 厚生労働省 Q&amp;A Q2 ※1)</li>
+</ul>
+<h3>受給期間(유효기간)</h3>
+<ul>
+<li>원칙적으로 <strong>離職日の翌日부터 1년</strong>. 所定給付日数 330일인 사람은 1년+30일, 360일인 사람은 1년+60일입니다. <strong>(근거: ハローワーク「基本手当について」受給期間, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a> / 雇用保険法 第20条, <a href="https://laws.e-gov.go.jp/law/349AC0000000116">https://laws.e-gov.go.jp/law/349AC0000000116</a>)</strong></li>
+<li>질병·부상·임신·출산·육아 등으로 계속 30일 이상 일할 수 없으면 신청으로 受給期間을 연장할 수 있습니다(최장 3년). (근거: 同上)</li>
+</ul>
+<h2>2. 基本手当日額 — 賃金日額·給付率·상한/하한 (令和8年8月1日~)</h2>
+<p><strong>계산 순서</strong>: ① 賃金日額 = 離職前 6개월간 임금(賞与 제외, 매월 정해진 임금 등) 총액 ÷ 180 → ② 賃金日額 범위(하한 3,203엔~연령별 상한)에 맞춤 → ③ 給付率을 곱해 基本手当日額(1엔 미만 절사). (근거: 厚生労働省「令和８年８月１日からの基本手当日額等の適用について」, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00050.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00050.html</a> / 厚生労働省 報道資料 令和8年7月31日 別添1·別添2·参考1, <a href="https://www.mhlw.go.jp/content/11607000/001729233.pdf">https://www.mhlw.go.jp/content/11607000/001729233.pdf</a> / ハローワーク Q&amp;A Q5, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</p>
+<h3>연령별 상한·하한 (令和8年8月1日~令和9年7月31日)</h3>
+<div class="tbl"><table><thead><tr><th>離職日 현재 연령</th><th>賃金日額 상한</th><th><strong>基本手当日額 상한</strong></th><th>給付率 구간(60세 미만 / 60~64세)</th></tr></thead><tbody>
+<tr><td><strong>30세 미만</strong></td><td>14,900엔</td><td><strong>7,450엔</strong></td><td>80% → 50% 逓減 (5,480~13,490엔 구간) / —</td></tr>
+<tr><td><strong>30세 이상 45세 미만</strong></td><td>16,540엔</td><td><strong>8,270엔</strong></td><td>동일</td></tr>
+<tr><td><strong>45세 이상 60세 미만</strong></td><td>18,220엔</td><td><strong>9,110엔</strong></td><td>동일</td></tr>
+<tr><td><strong>60세 이상 65세 미만</strong></td><td>17,400엔</td><td><strong>7,830엔</strong></td><td>80% → 45% 逓減 (5,480~12,120엔 구간)</td></tr>
+<tr><td>최저(전 연령)</td><td>3,203엔</td><td><strong>2,562엔</strong></td><td>0.8 × 3,203 = 2,562.4 → 2,562엔</td></tr>
+</tbody></table></div>
+<p>(근거: 厚生労働省 報道資料 令和8年7月31日 別添1·別添2, <a href="https://www.mhlw.go.jp/content/11607000/001729233.pdf">https://www.mhlw.go.jp/content/11607000/001729233.pdf</a> / 厚生労働省「雇用保険の基本手当日額の変更」令和8年7月31日, <a href="https://www.mhlw.go.jp/stf/newpage_74837.html">https://www.mhlw.go.jp/stf/newpage_74837.html</a> — &quot;8月1日(土)から開始&quot;, 令和7年度平均給与가 令和6年度보다 약 2.7% 상승)</p>
+<h3>계산식 (令和8年8月1日~, 1엔 미만 절사)</h3>
+<div class="tbl"><table><thead><tr><th>賃金日額 w</th><th>30~45세 / 45~60세 / 30세 미만</th><th>60~65세</th></tr></thead><tbody>
+<tr><td>3,203 ≤ w &lt; 5,480</td><td>y = 0.8w</td><td>y = 0.8w</td></tr>
+<tr><td>5,480 ≤ w ≤ 13,490 (60~64세는 ≤12,120)</td><td>y = 0.8w − 0.3 × {(w − 5,480) ÷ (13,490 − 5,480)} × w</td><td>y = 0.8w − 0.35 × {(w − 5,480) ÷ (12,120 − 5,480)} × w 와 0.05w + (12,120 × 0.4) 중 <strong>낮은 쪽</strong></td></tr>
+<tr><td>상한 이하 상위 구간 (13,490 &lt; w ≤ 상한 / 60~64세는 12,120 &lt; w ≤ 17,400)</td><td>y = 0.5w</td><td>y = 0.45w</td></tr>
+<tr><td>w &gt; 상한</td><td>상한액(7,450 / 8,270 / 9,110)</td><td>7,830</td></tr>
+</tbody></table></div>
+<p>(근거: 厚生労働省 報道資料 別添「参考1 基本手当日額の計算式及び金額(令和8年8月1日~)」, <a href="https://www.mhlw.go.jp/content/11607000/001729233.pdf">https://www.mhlw.go.jp/content/11607000/001729233.pdf</a>)</p>
+<ul>
+<li><strong>검산 예</strong> (리플릿 예시와 일치): w=6,000엔(60세 미만) → 4,683엔 / w=9,000엔 → 6,013엔 / 60~64세 w=12,120엔 → 5,454엔 / w=5,480엔 → 4,384엔. (근거: 同上 別添1 例·別添2)</li>
+<li><strong>상한 도달</strong>: 45~60세 w=18,220엔 → 9,110엔, w=20,000엔 → 9,110엔 / 30~45세 w=16,540엔 → 8,270엔 / 60~64세 w=17,400엔 → 7,830엔.</li>
+<li>給付率은 <strong>賃金이 낮을수록 높게(80%)</strong>, 높을수록 낮게(50%·60~64세는 45%) 逓減합니다. (근거: 厚生労働省 報道資料 別添1 注)</li>
+</ul>
+<h2>3. 所定給付日数 — 일반 vs 회사 사정</h2>
+<h3>① 一般(자기사정·정년·계약기간 만료 등)</h3>
+<div class="tbl"><table><thead><tr><th>被保険者期間</th><th>10년 미만</th><th>10년 이상 20년 미만</th><th>20년 이상</th></tr></thead><tbody>
+<tr><td>全年齢</td><td><strong>90일</strong></td><td><strong>120일</strong></td><td><strong>150일</strong></td></tr>
+</tbody></table></div>
+<p>(근거: ハローワーク「基本手当の所定給付日数」2. 1及び3以外の離職者, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日), <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a>)</p>
+<h3>② 特定受給資格者 · 일부 特定理由離職者</h3>
+<div class="tbl"><table><thead><tr><th>離職日 연령 \ 被保険者期間</th><th>1년 미만</th><th>1년 이상 5년 미만</th><th>5년 이상 10년 미만</th><th>10년 이상 20년 미만</th><th>20년 이상</th></tr></thead><tbody>
+<tr><td>30세 미만</td><td>90일</td><td>90일</td><td>120일</td><td>180일</td><td>—</td></tr>
+<tr><td>30세 이상 35세 미만</td><td>90일</td><td>120일</td><td>180일</td><td>210일</td><td>240일</td></tr>
+<tr><td>35세 이상 45세 미만</td><td>90일</td><td>150일</td><td>180일</td><td>240일</td><td>270일</td></tr>
+<tr><td>45세 이상 60세 미만</td><td>90일</td><td>180일</td><td>240일</td><td>270일</td><td>330일</td></tr>
+<tr><td>60세 이상 65세 미만</td><td>90일</td><td>150일</td><td>180일</td><td>210일</td><td>240일</td></tr>
+</tbody></table></div>
+<p>(근거: ハローワーク「基本手当の所定給付日数」1. 特定受給資格者及び一部の特定理由離職者, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日), <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a>)</p>
+<ul>
+<li><strong>일부 特定理由離職者</strong>(特定理由離職者の範囲 1 = 계약기간 만료·갱신 희망에도 갱신 미합의 등)는 <strong>離職日이 2009년 3월 31일~2027년(令和9年) 3월 31일</strong>인 경우에 한해 잠정적으로 特定受給資格者와 같은 日数가 적용됩니다. 定年退職이나 갱신을 희망하지 않은 계약기간 만료는 ① 一般 표입니다. (근거: ハローワーク「基本手当の所定給付日数」※補足1, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html</a> / 厚生労働省 雇用保険制度の概要 위 &quot;有期労働契約が更新されなかったことによる離職者については、原則(ロ)の給付日数だが、令和9年3月31日までは暫定的に(イ)の給付日数&quot;)</li>
+<li>③ <strong>就職困難者</strong>(장애자 등)는 45세 미만 150일(1년 미만)·300일(1년 이상), 45~65세 미만 150일/360일입니다. (근거: 同上)</li>
+<li>所定給付日数는 <strong>離職日 현재 연령</strong>과 <strong>算定基礎期間</strong>(같은 사업주 밑 계속 피보험자 기간 등)으로 정해지고, <strong>ハローワーク이 離職理由를 판단</strong>합니다. (근거: ハローワーク「基本手当の所定給付日数」위 / 厚生労働省 Q&amp;A Q21, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+</ul>
+<h2>4. 給付制限 (2025년 4월 개정) — 자기사정 퇴직도 원칙 1개월</h2>
+<div class="tbl"><table><thead><tr><th>사유</th><th>給付制限</th></tr></thead><tbody>
+<tr><td><strong>正当한 이유 없는 자기사정 퇴직</strong> (離職日 <strong>2025년 4월 1일 이후</strong>)</td><td>待期 7일 경과 후 <strong>원칙 1개월</strong></td></tr>
+<tr><td>同上, 5년 내 자기사정 퇴직으로 수급자격 결정을 <strong>2회 이상</strong> 받은 적 있음 (이번이 3회째 이상)</td><td><strong>3개월</strong></td></tr>
+<tr><td><strong>重責解雇</strong>(자기 책임에 의한 중대한 이유로 해고)</td><td><strong>3개월</strong></td></tr>
+<tr><td>離職日 <strong>2025년 3월 31일 이전</strong> 자기사정 퇴직 (구제도)</td><td>원칙 2개월 (5년간 3회 이상이면 3개월) — <strong>더 이상 적용 안 됨</strong></td></tr>
+<tr><td>特定受給資格者(倒産·解雇 등)·特定理由離職者</td><td><strong>없음</strong></td></tr>
+</tbody></table></div>
+<p>(근거: 厚生労働省「令和７年４月以降に教育訓練等を受ける場合、給付制限が解除され、基本手当を受給できます」, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html</a> / 厚生労働省 Q&amp;A Q20, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日), <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a>)</p>
+<ul>
+<li><strong>문구 정리</strong>: 공식 표현은 &quot;退職日から遡って5年間のうちに2回以上正当な理由なく自己都合退職し受給資格決定を受けた場合、給付制限は3か月&quot;입니다. 즉 과거 5년 사이 자기사정 퇴직으로 이미 2번 수급자격 결정을 받은 사람이 또 자기사정으로 퇴직하면(3번째) 3개월입니다. (근거: 同上)</li>
+<li><strong>教育訓練 수강 시 해제</strong>: 令和7년 4월 1일 이후 시작된 教育訓練等(教育訓練給付金 대상 교육, 公共職業訓練, 短期訓練受講費 대상 등)을 離職前 1년 이내에 받았거나(중도 퇴교 제외) 離職後 받고 있으면 그 기간과 종료 후 기간의 給付制限이 해제됩니다. 단 重責解雇는 대상 외입니다. (근거: 厚生労働省 위 ページ, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html</a>)</li>
+<li><strong>스스로 잊지 말 것</strong>: 구버전 도구·블로그의 &quot;자기사정 퇴직은 신청 후 약 2개월 뒤부터&quot;는 2025년 3월 31일 이전 퇴직자 기준입니다. 2026년 이후 퇴직자는 <strong>원칙 1개월</strong>입니다. (근거: 同上)</li>
+</ul>
+<h2>5. ハローワーク 절차 (신청 → 수급)</h2>
+<ol>
+<li><strong>離職票 받기</strong>: 회사가 雇用保険被保険者資格喪失届·離職証明書를 제출하면 ハローワーク에서 離職票(離職票-1·2)가 발급됩니다. 離職票가 없어도 다른 증빙으로 수급 신청을 상담할 수 있습니다. (근거: 厚生労働省「離職されたみなさまへ」, <a href="https://www.mhlw.go.jp/content/11600000/000951119.pdf">https://www.mhlw.go.jp/content/11600000/000951119.pdf</a> / ハローワーク「基本手当について」, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a>)</li>
+<li><strong>求職申込み·受給資格決定</strong>: 거주지 관할 ハローワーク에 출두해 求職申込み를 하고 受給資格決定을 받습니다. (근거: ハローワーク「基本手当について」, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a>)</li>
+<li><strong>待期 7일</strong>: 求職申込み 후 7일간은 지급되지 않습니다. (근거: 厚生労働省「離職されたみなさまへ」, <a href="https://www.mhlw.go.jp/content/11600000/000951119.pdf">https://www.mhlw.go.jp/content/11600000/000951119.pdf</a>)</li>
+<li><strong>雇用保険説明会 등</strong>: 職業講習会·雇用保険説明会·失業認定日 등 ハローワーク 출두가 필요합니다. (근거: 厚生労働省 Q&amp;A Q8, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+<li><strong>給付制限</strong>: 자기사정이면 원칙 1개월 (4절).</li>
+<li><strong>失業認定</strong>: <strong>4주에 1회</strong> 지정된 認定日에 출두해 失業認定을 받습니다. 求職活動 실적은 원칙적으로 전회 認定日부터 이번 認定日前日까지 <strong>2회 이상</strong> 필요하고, 給付制限 3개월인 사람은 3회(2개월이면 2회) 등 첫 회 조건이 다릅니다. (근거: 厚生労働省 Q&amp;A Q8·Q33, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a> / 雇用保険法 第15条第3項, <a href="https://laws.e-gov.go.jp/law/349AC0000000116">https://laws.e-gov.go.jp/law/349AC0000000116</a>)</li>
+<li><strong>지급</strong>: 失業認定日 이후 지정 계좌로 입금됩니다. (근거: 厚生労働省 Q&amp;A Q8, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+<li><strong>재취업 시</strong>: 조기 재취업하면 요건에 따라 <strong>再就職手当</strong>을 받을 수 있고, 給付制限 중에 재취업해도 요건을 갖추면 再就職手当 대상이 될 수 있습니다. (근거: 厚生労働省 Q&amp;A Q20·Q35, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+</ol>
+<h2>6. 非自発的失業者 国保 경감 연계</h2>
+<p>회사 사정(倒産·解雇·雇止め 등)으로 퇴직해 <strong>特定受給資格者·特定理由離職者</strong>로 인정되면, 실업급여(基本手当)뿐 아니라 <strong>国民健康保険料 軽減</strong>도 함께 챙기세요.</p>
+<ul>
+<li><strong>대상</strong>: 雇用保険의 特定受給資格者 또는 特定理由離職者로 실업급여(실업등급부)를 받는 사람(<strong>離職日 시점 65세 미만</strong>), 離職理由 코드 11·12·21·22·31·32 / 23·33·34.</li>
+<li><strong>내용</strong>: 前年의 給与所得을 <strong>100분의 30</strong>으로 간주해 福岡市 국보료를 계산(경감 판정 소득도 30% 간주 → 2할 경감 등과 중첩 가능).</li>
+<li><strong>기간·절차</strong>: 離職日의 다음 날이 속한 달부터 다음 연도 말까지. <strong>雇用保険受給資格者証</strong>(또는 受給資格通知)를 들고 구청 保険年金課에 <strong>신청</strong>해야 적용됩니다.</li>
+<li>예: 40~64세 단신·전년 급여 400만 엔 → 정상 348,900엔 → <strong>108,900엔</strong> (연 240,000엔 절감).</li>
+</ul>
+<p>(근거: 福岡市「非自発的失業者の保険料軽減」, <a href="https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-04.html">https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-04.html</a> / 福岡市「国民健康保険料の計算方法」, <a href="https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-02.html">https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-02.html</a> / 자세한 계산은 14편과 <code>/health-insurance/</code>)</p>
+<ul>
+<li>退職 후 任意継続 vs 国保 선택, 国保 加入 신고 14일 이내 등은 14편(<code>work/jp-guides/14-japan-national-health-insurance-guide.md</code>)을 참고하세요.</li>
+</ul>
+<h2>7. 계산 예시 (令和8年8月1日~ 기준, 基本手当日額은 1엔 미만 절사)</h2>
+<div class="tbl"><table><thead><tr><th>예</th><th>나이·월급·기간·사유</th><th>賃金日額</th><th>基本手当日額</th><th>所定給付日数</th><th><strong>총액(수급 개시 후)</strong></th></tr></thead><tbody>
+<tr><td>A</td><td>30세·월 25만·자기사정·3년(36개월)</td><td>8,333</td><td><strong>5,775</strong></td><td>90일</td><td><strong>519,750</strong></td></tr>
+<tr><td>B</td><td>35세·월 25만·회사사정·3년</td><td>8,333</td><td><strong>5,775</strong></td><td>150일</td><td><strong>866,250</strong></td></tr>
+<tr><td>C</td><td>35세·월 30만·회사사정·3년</td><td>10,000</td><td><strong>6,307</strong></td><td>150일</td><td><strong>946,050</strong></td></tr>
+<tr><td>D</td><td>50세·월 45만·자기사정·12년(144개월)</td><td>15,000</td><td><strong>7,500</strong></td><td>120일</td><td><strong>900,000</strong></td></tr>
+<tr><td>E</td><td>50세·월 60만·자기사정·25년</td><td>20,000 → 상한 18,220</td><td><strong>9,110</strong></td><td>150일</td><td><strong>1,366,500</strong></td></tr>
+<tr><td>F</td><td>25세·월 20만·자기사정·3년</td><td>6,666</td><td><strong>5,036</strong></td><td>90일</td><td><strong>453,240</strong></td></tr>
+<tr><td>G</td><td>60세·월 30만·회사사정·3년</td><td>10,000</td><td><strong>5,348</strong></td><td>150일</td><td><strong>802,200</strong></td></tr>
+<tr><td>H</td><td>60세·월 30만·자기사정·3년</td><td>10,000</td><td><strong>5,348</strong></td><td>90일</td><td><strong>481,320</strong></td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>A</strong>: 賃金日額 = 250,000 × 6 ÷ 180 = 8,333.33 → 8,333엔. 30~45세·w 8,333은 5,480~13,490 구간이라 <code>0.8×8,333 − 0.3×{(8,333−5,480)/(13,490−5,480)}×8,333 = 6,666.4 − 890.41 = 5,775.99 → 5,775엔</code>. 5,775 × 90일 = 519,750엔.</li>
+<li><strong>C</strong>: w=10,000 → <code>8,000 − 0.3×{(4,520)/(8,010)}×10,000 = 8,000 − 1,692.88 = 6,307.12 → 6,307엔</code>. 35~45세·1~5년 特定受給資格者 = 150일 → 946,050엔.</li>
+<li><strong>D</strong>: w=15,000은 13,490 초과라 50% 구간 → 0.5 × 15,000 = 7,500엔. 一般·10~20년 = 120일 → 900,000엔.</li>
+<li><strong>E</strong>: w=20,000은 45~60세 상한 18,220을 넘어 상한 적용 → 9,110엔. 一般·20년 이상 = 150일 → 1,366,500엔.</li>
+<li><strong>G</strong>: 60~64세·w=10,000 → <code>min(0.8×10,000 − 0.35×{(4,520)/(6,640)}×10,000, 0.05×10,000 + 4,848) = min(5,617.47, 5,348) = 5,348엔</code>.</li>
+<li><strong>A와 B</strong>: 같은 월급·같은 가입 기간이라도 자기사정(90일)과 회사사정(150일)을 가르면 총액이 519,750 vs 866,250엔으로 벌어집니다. 給付制限도 자기사정만 1개월 붙습니다.</li>
+<li>모든 값은 <code>work/jp-guides/_verify_13_15.py</code>로 검산해 오차 0을 확인했습니다. 賞与·수당 포함 여부, 賃金支払基礎日数 등 실제 賃金日額은 離職票·賃金台帳으로 확인해야 합니다.</li>
+</ul>
+<h2>8. <code>/unemployment/</code> 일본 실업급여 예상기 — 사용법과 한계</h2>
+<p>👉 <strong><a href="https://brother-jong.github.io/unemployment/">https://brother-jong.github.io/unemployment/</a></strong></p>
+<p>화면 문구: &quot;그만두면 실업급여를 얼마, 얼마나 받는지 계산해요.&quot; / &quot;나이와 그만둔 이유까지 넣어 하루 금액과 받는 기간을 계산해요. 자기 사정 퇴직은 대기 7일 뒤 원칙 1개월 제한이 있어요.&quot;</p>
+<h3>화면 입력 칸 4개 (실제 라벨 그대로)</h3>
+<div class="tbl"><table><thead><tr><th>입력 칸</th><th>힌트</th><th>기본값</th></tr></thead><tbody>
+<tr><td>고용보험 가입 기간 (개월)</td><td><code>회사 다닌 기간</code></td><td><strong>24</strong></td></tr>
+<tr><td>월급 (엔)</td><td><code>세전 월급, 상여 제외</code></td><td><strong>250000</strong></td></tr>
+<tr><td>나이 (세)</td><td><code>그만둘 때 나이</code></td><td><strong>30</strong></td></tr>
+<tr><td>그만둔 이유</td><td><code>0=자기 사정, 1=회사 사정</code></td><td><strong>0</strong></td></tr>
+</tbody></table></div>
+<p><strong>「실업급여 예상하기」</strong>를 누르면 결과 카드가 나옵니다.</p>
+<ul>
+<li><strong>판정 배지</strong>: <code>받을 수 있어요</code> / <code>기간 부족</code></li>
+<li><strong>큰 금액</strong>: <code>총 약 ¥…</code> / <code>아직 못 받아요</code></li>
+<li><strong>항목 카드</strong>:</li>
+<li><code>하루 금액</code> — &quot;2026년 8월 1일 기준 연령별 상한·급여율을 반영했어요&quot;</li>
+<li><code>받는 기간</code> — 자기 사정은 90/120/150일, 회사 사정은 나이·기간별 표(90~330일)로 표시</li>
+<li><code>주의</code> — &quot;대기 기간 있음&quot; — 자기 사정은 &quot;대기 7일 뒤 원칙 1개월 제한&quot;, 회사 사정은 &quot;대기 7일 뒤 수급&quot;으로 표시</li>
+<li>하단에 &quot;일본 직장 생활&quot; 제휴 링크 자리(미연결)가 있습니다.</li>
+</ul>
+<h3>도구의 계산식</h3>
+<ul>
+<li>賃金日額 = <code>월급 ÷ 30</code>(6개월 임금 총액 ÷ 180과 같은 값으로 가정), 연령별 상한·하한 3,203엔 적용</li>
+<li>基本手当日額 = 令和8年8月1日 기준 逓減식(80%→50%, 60~64세는 80%→45%), 1엔 미만 절사</li>
+<li>받는 기간: 자기 사정은 가입 12개월 이상에서 90/120/150일, 회사 사정은 가입 6개월 이상에서 나이·기간별 표(90~330일)</li>
+</ul>
+<h3>예시 재현 (도구 공식으로 검산)</h3>
+<div class="tbl"><table><thead><tr><th>입력</th><th>하루 금액</th><th>일수</th><th>총액</th></tr></thead><tbody>
+<tr><td>25만 / 24개월 / 30세 / 자기 사정</td><td>5,775</td><td>90일</td><td><strong>519,750</strong></td></tr>
+<tr><td>25만 / 36개월 / 35세 / 회사 사정</td><td>5,775</td><td>150일</td><td><strong>866,250</strong></td></tr>
+<tr><td>45만 / 144개월 / 50세 / 자기 사정</td><td>7,500</td><td>120일</td><td><strong>900,000</strong></td></tr>
+<tr><td>30만 / 36개월 / 60세 / 회사 사정</td><td>5,348</td><td>150일</td><td><strong>802,200</strong></td></tr>
+</tbody></table></div>
+<h3>이 도구를 읽을 때 꼭 알아둘 것 — 한계</h3>
+<ol>
+<li><strong>월급이 매달 같다고 가정</strong>합니다. 실제 賃金日額은 離職前 6개월 임금 총액(賞与 제외) ÷ 180이라 변동·수당·결근에 따라 달라집니다.</li>
+<li><strong>就職困難者 표와 特定理由離職者의 세부 구분</strong>은 넣지 않았습니다. 최종 離職理由와 일수는 ハローワーク이 결정합니다.</li>
+<li><strong>受給期間 1년</strong> 안에 다 받지 못하면 남은 일수가 사라집니다. 질병·육아 등 연장 사유는 표시하지 않습니다.</li>
+<li><strong>非自発的失業者 国保 경감</strong> 연계는 계산에 넣지 않았습니다. 회사 사정이면 국보 경감도 함께 신청하세요.</li>
+</ol>
+<h3>대표값 (令和8年8月1日~)</h3>
+<div class="tbl"><table><thead><tr><th>조건</th><th>基本手当日額</th><th>所定給付日数</th><th>총액</th></tr></thead><tbody>
+<tr><td>30세·월 25만·자기사정·3년</td><td>5,775엔</td><td>90일</td><td>519,750엔</td></tr>
+<tr><td>35세·월 25만·회사사정·3년</td><td>5,775엔</td><td>150일</td><td>866,250엔</td></tr>
+<tr><td>35세·월 30만·회사사정·3년</td><td>6,307엔</td><td>150일</td><td>946,050엔</td></tr>
+<tr><td>50세·월 45만·자기사정·12년</td><td>7,500엔</td><td>120일</td><td>900,000엔</td></tr>
+<tr><td>60세·월 30만·회사사정·3년</td><td>5,348엔</td><td>150일</td><td>802,200엔</td></tr>
+</tbody></table></div>
+<h3>보조 도구 <code>/health-insurance/</code>와 함께 보기</h3>
+<ul>
+<li>회사 사정으로 퇴직했다면 실업급여를 신청하면서 <strong>非自発的失業者 国保 경감</strong>도 함께 신청하세요. 前年 급여소득을 30%로 간주해 福岡市 国保료가 크게 줄어들 수 있습니다(40~64세·전년 급여 400만 엔: 348,900 → 108,900엔). (근거: 福岡市「非自発的失業者の保険料軽減」, <a href="https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-04.html">https://www.city.fukuoka.lg.jp/hofuku/kokuho/hp/seido/06-04.html</a>)</li>
+<li>国保료 자체 계산은 <code>/health-insurance/</code>와 14편을, 주민세는 <code>/resident-tax/</code>를 참고하세요.</li>
+</ul>
+<h2>9. 주의점·법률/노무 면책 안내</h2>
+<ul>
+<li>수급 자격·離職理由·所定給付日数·給付制限은 <strong>ハローワーク이 離職票·증빙·사업주 주장을 확인해 결정</strong>합니다. 본인 판단과 다를 수 있으니 반드시 관할 ハローワーク에 확인하세요. (근거: 厚生労働省 Q&amp;A Q21, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+<li>基本手当日額·上·下限은 매년 8월 1일에 毎月勤労統計에 따라 바뀝니다. 이 글은 <strong>令和8年8月1日~令和9年7月31日</strong> 적용치입니다. (근거: 厚生労働省 報道資料 令和8年7月31日, <a href="https://www.mhlw.go.jp/content/11607000/001729233.pdf">https://www.mhlw.go.jp/content/11607000/001729233.pdf</a> / ハローワーク Q&amp;A Q5)</li>
+<li>失業 중 소득이 있는 활동(알바·파트 등)은 失業認定申告書로 신고해야 하며, 일한 날에 따라 基本手当이 지급되지 않거나 就職手続き가 필요할 수 있습니다. (근거: 厚生労働省 Q&amp;A Q35, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+<li>이 글과 도구는 공개 자료를 바탕으로 한 <strong>참고용 目安</strong>이며 법률·노무 자문이 아닙니다. 離職理由·체류 자격·재취업 계획에 개별 상담이 필요하면 ハローワーク, 労働基準監督署, 노무사·변호사 등 전문가에게 문의하세요. (근거: 厚生労働省「Q&amp;A~労働者の皆様へ~」, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</li>
+</ul>
+<h2>자주 묻는 질문</h2>
+<p><strong>Q1. 일본 실업급여(雇用保険) 조건은?</strong> 원칙적으로 <strong>離職日 以前 2년간 被保険者期間이 통산 12개월 이상</strong>이어야 하고, 倒産·解雇 등 <strong>特定受給資格者</strong>·계약 갱신 거부 등 <strong>特定理由離職者</strong>는 <strong>離職前 1년간 6개월 이상</strong>이면 됩니다. 被保険者期間은 離職日부터 1개월씩 구분해 賃金支払基礎日数 11일 이상(또는 80시간 이상)인 달을 1개월로 세고, 待期 7일 외에 자기사정이면 원칙 1개월의 給付制限이 있습니다. (근거: ハローワーク「基本手当について」, <a href="https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html">https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html</a> / 厚生労働省 Q&amp;A Q2·Q20,<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html</a>)</p>
+<p><strong>Q2. 고용보험 기본수당(基本手当日額)은 어떻게 계산하고 상한은 얼마인가요?</strong> <code>賃金日額 = 離職前 6개월 임금 총액 ÷ 180</code>을 구하고, 연령별 상한(賃金日額) 안에서 <strong>給付率 80%~50%(60~64세 45%~80%)</strong>를 곱합니다. 令和8年8月1日~ 基本手当日額 상한은 <strong>30세 미만 7,450엔 / 30세 이상 45세 미만 8,270엔 / 45세 이상 60세 미만 9,110엔 / 60세 이상 65세 미만 7,830엔</strong>, 하한은 <strong>2,562엔</strong>입니다. 예: 30세·월급 25만 엔 → 賃金日額 8,333엔 → 5,775엔. (근거: 厚生労働省 報道資料 令和8年7月31日, <a href="https://www.mhlw.go.jp/content/11607000/001729233.pdf">https://www.mhlw.go.jp/content/11607000/001729233.pdf</a> / 厚生労働省「雇用保険の基本手当日額の変更」, <a href="https://www.mhlw.go.jp/stf/newpage_74837.html">https://www.mhlw.go.jp/stf/newpage_74837.html</a>)</p>
+<p><strong>Q3. 일본 자기사정 퇴직 급부제한은 몇 개월인가요?</strong> <strong>2025년 4월 1일 이후 퇴직자부터 원칙 1개월</strong>(待期 7일 경과 후)입니다. 단 退職日부터 거슬러 5년 내 자기사정 퇴직으로 수급자격 결정을 <strong>2회 이상</strong> 받은 적이 있으면(3회째 이상) <strong>3개월</strong>, 重責解雇도 3개월이고, 令和7년 4월 이후 教育訓練等을 받으면 해제됩니다. 特定受給資格者·特定理由離職者에는 給付制限이 없습니다. (근거: 厚生労働省「令和７年４月以降に教育訓練等を受ける場合、給付制限が解除され、基本手当を受給できます」, <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html</a> / 厚生労働省 雇用保険制度の概要(令和8年9月4日), <a href="https://www.mhlw.go.jp/content/11601000/001745356.pdf">https://www.mhlw.go.jp/content/11601000/001745356.pdf</a>)</p>
+</article></main></body></html>

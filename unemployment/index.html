@@ -1,22 +1,35 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 실업급여를 얼마, 얼마나 받는지 예상하는 계산기"><meta property="og:description" content="일본 실업급여를 얼마, 얼마나 받는지 예상하는 계산기"><meta property="og:type" content="website"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일본 실업급여 예상기</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 6px}.sub{color:#5b657a;margin:0 0 18px;line-height:1.55}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 28px #1b2a4a12}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-size:13px;font-weight:700;color:#3d4a63;display:block}small{display:block;font-weight:400;color:#7a8499;margin-top:2px}input,select{width:100%;margin-top:6px;padding:12px;border:1px solid #ccd5e6;border-radius:11px;font-size:17px;background:#fbfcff}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:#2457e6;color:#fff;width:100%;margin-top:14px}.total{font-size:32px;font-weight:900}.badge{display:inline-block;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}.ok{background:#e6f7ec;color:#14743c}.warn{background:#fff3d6;color:#8a5a00}.bad{background:#ffe7e7;color:#b42318}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0f7}.item p{margin:3px 0 0;color:#68738a;font-size:13px;line-height:1.45}.amt{white-space:nowrap;font-weight:800}.note{font-size:12px;color:#7a8499;line-height:1.6}.slot{border:1.5px dashed #c6cfe2;border-radius:12px;padding:14px;color:#7a8499;text-align:center;font-size:13px}textarea{width:100%;min-height:130px;border:1px solid #ccd5e6;border-radius:12px;padding:12px;font:inherit;line-height:1.6;background:#fbfcff}.ghost{background:#edf1fb;color:#2457e6}</style></head><body><main><h1>일본 실업급여 예상기</h1><p class="sub">그만두면 실업급여를 얼마, 얼마나 받는지 계산해요.</p><section class="card"><div class="grid" id="fields"></div><button class="primary" onclick="calc()">실업급여 예상하기</button><p class="note">고용보험 가입 기간과 그만둔 이유로 받을 수 있는 기간을 대략 계산해요.</p></section>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 실업급여를 얼마, 얼마나 받는지 예상하는 계산기"><meta property="og:description" content="일본 실업급여를 얼마, 얼마나 받는지 예상하는 계산기"><meta property="og:type" content="website"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일본 실업급여 예상기</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 6px}.sub{color:#5b657a;margin:0 0 18px;line-height:1.55}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 28px #1b2a4a12}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-size:13px;font-weight:700;color:#3d4a63;display:block}small{display:block;font-weight:400;color:#7a8499;margin-top:2px}input,select{width:100%;margin-top:6px;padding:12px;border:1px solid #ccd5e6;border-radius:11px;font-size:17px;background:#fbfcff}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:#2457e6;color:#fff;width:100%;margin-top:14px}.total{font-size:32px;font-weight:900}.badge{display:inline-block;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}.ok{background:#e6f7ec;color:#14743c}.warn{background:#fff3d6;color:#8a5a00}.bad{background:#ffe7e7;color:#b42318}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0f7}.item p{margin:3px 0 0;color:#68738a;font-size:13px;line-height:1.45}.amt{white-space:nowrap;font-weight:800}.note{font-size:12px;color:#7a8499;line-height:1.6}.slot{border:1.5px dashed #c6cfe2;border-radius:12px;padding:14px;color:#7a8499;text-align:center;font-size:13px}textarea{width:100%;min-height:130px;border:1px solid #ccd5e6;border-radius:12px;padding:12px;font:inherit;line-height:1.6;background:#fbfcff}.ghost{background:#edf1fb;color:#2457e6}</style></head><body><main><h1>일본 실업급여 예상기</h1><p class="sub">그만두면 실업급여를 얼마, 얼마나 받는지 계산해요.</p><section class="card"><div class="grid" id="fields"></div><button class="primary" onclick="calc()">실업급여 예상하기</button><p class="note">나이와 그만둔 이유까지 넣어 하루 금액과 받는 기간을 계산해요. 자기 사정 퇴직은 대기 7일 뒤 원칙 1개월 제한이 있어요.</p></section>
 <section class="card" id="result" hidden><div id="verdict"></div><div class="total" id="total"></div><div id="items"></div></section>
-<section class="card"><h2>일본 직장 생활</h2><div class="slot">제휴 링크 자리 (일본 생활 · 여행) — 반응 확인 후 연결 예정</div></section></main><script>const F=[["months","고용보험 가입 기간 (개월)","회사 다닌 기간",24],["salary","월급 (엔)","세전 월급",250000]];
+<section class="card"><h2>일본 직장 생활</h2><div class="slot">제휴 링크 자리 (일본 생활 · 여행) — 반응 확인 후 연결 예정</div></section></main><script>const F=[["months","고용보험 가입 기간 (개월)","회사 다닌 기간",24],["salary","월급 (엔)","세전 월급, 상여 제외",250000],["age","나이 (세)","그만둘 때 나이",30],["reason","그만둔 이유","0=자기 사정, 1=회사 사정",0]];
 const $=id=>document.getElementById(id);
 $("fields").innerHTML=F.map(([id,l,h,v])=>`<label>${l}<small>${h}</small><input id="${id}" type="number" inputmode="numeric" min="0" value="${v}"></label>`).join("");
 const yen=n=>"¥"+Math.round(n).toLocaleString("ja-JP");
-function calc(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));
-const daily=Math.min(8160,Math.max(2200,v.salary/30*0.6));
+function vals(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));return v;}
+function show(badge,total,items){$("result").hidden=false;$("verdict").innerHTML=badge;$("total").textContent=total;$("items").innerHTML=items.map(([n,a,m])=>`<div class="item"><div><b>${n}</b><p>${m}</p></div><div class="amt">${a}</div></div>`).join("");$("result").scrollIntoView({behavior:"smooth"});}
+function dailyAmount(salary,age){
+let w=Math.floor(salary/30);
+const wageCap=age<30?14900:age<45?16540:age<60?18220:17400;
+w=Math.min(wageCap,Math.max(3203,w));
+let y;
+if(age>=60){if(w<5480)y=0.8*w;else if(w<=12120)y=Math.min(0.8*w-0.35*((w-5480)/6640)*w,0.05*w+4848);else y=0.45*w;}
+else{if(w<5480)y=0.8*w;else if(w<=13490)y=0.8*w-0.3*((w-5480)/8010)*w;else y=0.5*w;}
+return Math.floor(y);}
+function calc(){const v=vals();const age=Math.floor(v.age);const company=v.reason>=1;
+const daily=dailyAmount(v.salary,age);
 let days=0,note="";
-if(v.months<12){days=0;note="자기 사정 퇴직은 가입 12개월 이상이어야 받을 수 있어요. 회사 사정·계약 만료면 6개월부터 가능해요.";}
-else if(v.months<120){days=90;note="자기 사정 퇴직 기준 90일이에요. 회사 사정이면 더 길어질 수 있어요.";}
-else if(v.months<240){days=120;note="자기 사정 퇴직 기준 120일이에요.";}
-else{days=150;note="자기 사정 퇴직 기준 150일이에요.";}
-$("result").hidden=false;
-$("verdict").innerHTML=days>0?'<span class="badge ok">받을 수 있어요</span>':'<span class="badge warn">기간 부족</span>';
-$("total").textContent=days>0?("총 약 "+yen(daily*days)):"아직 못 받아요";
-$("items").innerHTML=[
-["하루 금액",yen(daily),"월급의 약 60% 기준, 상한이 있어요"],
+if(company){
+ if(v.months<6){days=0;note="회사 사정이어도 가입 6개월 이상이어야 받을 수 있어요.";}
+ else{const table=age<30?[90,90,120,180,180]:age<35?[90,120,180,210,240]:age<45?[90,150,180,240,270]:age<60?[90,180,240,270,330]:[90,150,180,210,240];
+ const idx=v.months<12?0:v.months<60?1:v.months<120?2:v.months<240?3:4;days=table[idx];note="회사 사정 퇴직 기준 "+days+"일이에요. 최종 판단은 헬로워크가 해요.";}
+}else{
+ if(v.months<12){days=0;note="자기 사정 퇴직은 가입 12개월 이상이어야 받을 수 있어요. 회사 사정·계약 만료면 6개월부터 가능해요.";}
+ else if(v.months<120){days=90;note="자기 사정 퇴직 기준 90일이에요.";}
+ else if(v.months<240){days=120;note="자기 사정 퇴직 기준 120일이에요.";}
+ else{days=150;note="자기 사정 퇴직 기준 150일이에요.";}
+}
+show(days>0?'<span class="badge ok">받을 수 있어요</span>':'<span class="badge warn">기간 부족</span>',
+days>0?("총 약 "+yen(daily*days)):"아직 못 받아요",[
+["하루 금액",yen(daily),"2026년 8월 1일 기준 연령별 상한·급여율을 반영했어요"],
 ["받는 기간",days+"일",note],
-["주의","대기 기간 있음","자기 사정 퇴직은 신청 후 약 2개월 뒤부터 나와요. 헬로워크에서 구직 활동이 필요해요."]]
-.map(([n,a,m])=>`<div class="item"><div><b>${n}</b><p>${m}</p></div><div class="amt">${a}</div></div>`).join("");
-$("result").scrollIntoView({behavior:"smooth"});}</script></body></html>
+["주의","대기 기간 있음",company?"신청 후 대기 7일이 지나면 받을 수 있어요. 헬로워크에서 구직 활동이 필요해요.":"자기 사정 퇴직은 대기 7일 뒤 원칙 1개월 제한이 있어요. 헬로워크에서 구직 활동이 필요해요."]]);}
+</script></body></html>
