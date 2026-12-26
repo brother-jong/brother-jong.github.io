@@ -1,0 +1,186 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 보너스(賞与)에서 사회보험료·소득세가 월급과 다르게 빠지는 구조를 協会けんぽ 福岡 令和8年度(健康保険 10.11%+子ども・子育て支援金 0.23%+40~64세 介護 1.62%, 厚生年金 9.15% 본인분, 雇用保険 5/1000), 標準賞与額 1,000엔 절사·健康保険 年度 573만 엔·厚生年金 月 150만 엔 상한, 国税庁 令和8年分「賞与に対する源泉徴収税額の算出率の表」(전월 사회보험료 공제 후 급여 기준)로 정리합니다. 500,000엔·2,000,000엔 예시 재검산, 住民税는 賞与에서 떼지 않는다는 점, /bonus-tax/ 계산기의 입력법과 한계까지 안내합니다."><meta property="og:title" content="일본 보너스(賞与)에서 세금·보험료는 왜 이렇게 빠질까? 실수령 계산과 2026년 기준 (2026)"><meta property="og:description" content="일본 보너스(賞与)에서 사회보험료·소득세가 월급과 다르게 빠지는 구조를 協会けんぽ 福岡 令和8年度(健康保険 10.11%+子ども・子育て支援金 0.23%+40~64세 介護 1.62%, 厚生年金 9.15% 본인분, 雇用保険 5/1000), 標準賞与額 1,000엔 절사·健康保険 年度 573만 엔·厚生年金 月 150만 엔 상한, 国税庁 令和8年分「賞与に対する源泉徴収税額の算出率の表」(전월 사회보험료 공제 후 급여 기준)로 정리합니다. 500,000엔·2,000,000엔 예시 재검산, 住民税는 賞与에서 떼지 않는다는 점, /bonus-tax/ 계산기의 입력법과 한계까지 안내합니다."><meta property="og:type" content="article"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://brother-jong.github.io/guide/japan-bonus-tax-guide/"><title>일본 보너스(賞与)에서 세금·보험료는 왜 이렇게 빠질까? 실수령 계산과 2026년 기준 (2026)</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px;line-height:1.75}h1{font-size:27px;line-height:1.35}h2{font-size:21px;margin-top:34px}h3{font-size:17px;margin-top:24px}a{color:#2457e6;word-break:break-all}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #e2e7f2;padding:8px;text-align:left;vertical-align:top}th{background:#eef2fb}pre{background:#172033;color:#fff;padding:14px;border-radius:12px;white-space:pre-wrap;font-size:14px;line-height:1.6}code{background:#edf1fb;padding:1px 5px;border-radius:5px}.cta{display:block;background:#2457e6;color:#fff;text-align:center;padding:14px;border-radius:12px;font-weight:800;text-decoration:none;margin:18px 0}.note{font-size:12px;color:#7a8499}.back{font-size:14px}blockquote{margin:14px 0;padding:12px 14px;background:#eef2fb;border-radius:12px}</style></head><body><main><p class="back"><a href="/">← 일본 생활 도구 모음</a> · <a href="/guide/">안내 글 목록</a></p><article class="card"><h1>일본 보너스(賞与)에서 세금·보험료는 왜 이렇게 빠질까? 실수령 계산과 2026년 기준 (2026)</h1>
+<p>결론부터 말하면, 일본의 賞与(보너스)는 월급과 <strong>① 사회보험료 ② 소득세 ③ 주민세</strong> 세 가지가 모두 다른 방식으로 계산됩니다.</p>
+<a class="cta" href="/bonus-tax/">관련 계산 도구 바로 쓰기</a>
+<ol>
+<li><strong>사회보험료</strong> — 월급은 標準報酬月額(等級表)으로 정해지지만, 賞与는 <strong>賞与額(세전)에서 1,000엔 미만을 버린 標準賞与額에 料率을 직접 곱합니다</strong>. 健康保険·介護保険·子ども・子育て支援金은 <strong>年度(4월 1일~다음 해 3월 31일) 누계 573만 엔</strong>, 厚生年金은 <strong>1개월 150만 엔</strong>이 상한입니다. 福岡県의 協会けんぽ 令和8年度는 健康保険 <strong>10.11%</strong>(본인 5.055%) + 子ども・子育て支援金 <strong>0.23%</strong>(본인 0.115%) + 40~64세 介護保険 <strong>1.62%</strong>(본인 0.81%)이고, 厚生年金은 <strong>18.3% 중 본인 9.15%</strong>, 雇用保険은 <strong>5/1,000(본인)</strong>입니다. (근거: 協会けんぽ「令和8年度の協会けんぽの保険料率」, <a href="https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html">https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html</a> / 協会けんぽ「令和8年3月分（4月納付分）からの健康保険・厚生年金保険の保険料額表（福岡支部）」, <a href="https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf">https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf</a> / こども家庭庁「子ども・子育て支援金制度について」, <a href="https://www.cfa.go.jp/policies/kodomokosodateshienkinseido">https://www.cfa.go.jp/policies/kodomokosodateshienkinseido</a> / 厚生労働省「令和8（2026）年度 雇用保険料率のご案内」, <a href="https://www.mhlw.go.jp/content/001692566.pdf">https://www.mhlw.go.jp/content/001692566.pdf</a>)</li>
+</ol>
+<ol>
+<li><strong>소득세</strong> — 賞与는 月額表이 아니라 <strong>「賞与に対する源泉徴収税額の算出率の表」</strong>를 씁니다. <strong>전월 급여(賞与 제외)의 사회보험료 등 공제 후 금액</strong>과 扶養親族等 수로 率을 정한 다음 <strong>(賞与 − 사회보험료 등) × 率</strong>(1엔 미만 절사)로 떼고, 이 率에는 <strong>復興特別所得税(2.1%)가 이미 포함</strong>되어 있습니다(예: 2.042% = 2% × 1.021). (근거: 国税庁「No.2523 賞与に対する源泉徴収」, <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm">https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm</a> / 国税庁「令和8年分 源泉徴収税額表」, <a href="https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm">https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm</a> / 国税庁「賞与に対する源泉徴収税額の算出率の表（令和8年分）」, <a href="https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/15-16.pdf">https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/15-16.pdf</a>)</li>
+</ol>
+<ol>
+<li><strong>주민세</strong> — 賞与에서는 특별징수하지 않습니다. 住民税는 전년도(1~12월) 소득에 대해 다음 해 6월부터 매월 급여에서 12회 나눠 빼는 방식이라, 올해 받은 賞与는 <strong>다음 해 주민세</strong>에 반영됩니다. (근거: 福岡市「給与からの特別徴収」, <a href="https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/kojinshiminkenminzei/kyuyo_tokucho.html">https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/kojinshiminkenminzei/kyuyo_tokucho.html</a> / 富山県「個人の県民税」Q&amp;A, <a href="https://www.pref.toyama.jp/1107/kurashi/seikatsu/zeikin/kenzei/m02-00/m02-01.html">https://www.pref.toyama.jp/1107/kurashi/seikatsu/zeikin/kenzei/m02-00/m02-01.html</a>)</li>
+</ol>
+<p>예를 들어 福岡県·40세 미만·扶養 없음·전월 사회보험료 공제 후 급여 298,130엔(월급 35만 엔 가정)이 <strong>賞与 500,000엔</strong>을 받으면, 健康保険 25,275 + 子ども・子育て支援金 575 + 厚生年金 45,750 + 雇用保険 2,500 = <strong>사회보험료 74,100엔</strong>, 소득세는 (500,000 − 74,100) × 6.126% = <strong>26,090엔</strong>, 실수령은 <strong>399,810엔</strong>입니다. 같은 500,000엔을 2,000,000엔으로 올리면 厚生年金만 1개월 상한 150만 엔이 적용돼 厚生年金 137,250엔·사회보험료 250,650엔·소득세 107,165엔·실수령 <strong>1,642,185엔</strong>이 됩니다. (아래 4·6절 계산 예시와 <code>_verify_16_18.py</code> 검산)</p>
+<p><code>/bonus-tax/</code>(일본 보너스 세금 계산기)는 <strong>보너스 금액·전월 월급(사회보험료 공제 후)·40~64세 여부</strong> 3칸으로 실수령을 보여줍니다. 令和8年度 福岡 요율(40세 미만 14.82%·40~64세 15.63%), 標準賞与額 1,000엔 절사·상한(年度 573만·月 150만), 令和8年分 算出率表(扶養 0人)를 반영했습니다. (자세한 한계는 6절)</p>
+<p>이 글은 2026년 12월 26일 기준으로 확인한 国税庁·厚生労働省·全国健康保険協会·こども家庭庁·福岡市 공개 자료를 정리한 참고 자료이며 세무·노무 자문이 아닙니다. 실제 공제액은 급여명세서·源泉徴収票와 회사의 계산이 기준입니다.</p>
+<h2>1. 賞与와 월급 — 무엇이 다른가</h2>
+<div class="tbl"><table><thead><tr><th>항목</th><th>월급(給与)</th><th>賞与(ボーナス)</th><th>근거</th></tr></thead><tbody>
+<tr><td>사회보험료 기준</td><td>標準報酬月額(等級表) × 料率</td><td><strong>標準賞与額(1,000엔 미만 절사) × 料率</strong> (等級表 사용 안 함)</td><td>協会けんぽ 保険料額表 注記「賞与に係る保険料額」 / 日本年金機構「賞与にかかる保険料は…」</td></tr>
+<tr><td>健康保険·介護·子ども・子育て支援金 상한</td><td>없음(標準報酬月額 상한 139만 엔)</td><td><strong>年度(4/1~3/31) 누계 573만 엔</strong></td><td>協会けんぽ 保険料額表 注記 / 日本年金機構「従業員に賞与を支給したときの手続き」</td></tr>
+<tr><td>厚生年金 상한</td><td>標準報酬月額 상한 65만 엔</td><td><strong>1개월 150만 엔</strong>(같은 달 2회 이상이면 합산)</td><td>同上</td></tr>
+<tr><td>雇用保険</td><td>급여 총액 × 5/1,000</td><td><strong>賞与 총액 × 5/1,000</strong>(1,000엔 절사 없음)</td><td>厚生労働省「令和8年度 雇用保険料率」</td></tr>
+<tr><td>소득세</td><td>月額表(급여·扶養·社会保険料控除 등)</td><td><strong>算出率表</strong>(전월 社会保険料 등 공제 후 급여 + 扶養親族等 수로 率 결정) × (賞与 − 社会保険料 등)</td><td>国税庁 No.2523</td></tr>
+<tr><td>住民税</td><td>6월~다음 해 5월 매월 급여에서 特別徴収</td><td><strong>賞与에서 떼지 않음</strong>(전년 소득으로 다음 해 계산)</td><td>福岡市「給与からの特別徴収」 / 富山県 Q&amp;A</td></tr>
+<tr><td>4회 이상/년 지급</td><td>1회당</td><td><strong>賞与가 아니라 標準報酬月額의 対象</strong>(年 3회 이하만 賞与)</td><td>日本年金機構「従業員に賞与を支給したときの手続き」</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>賞与는 &quot;월급 여러 달 치를 한꺼번에&quot; 받는 것이 아니라, 받는 달의 標準賞与額에 料率을 곱하는 별도 계산</strong>입니다. 같은 달에 2회 이상 지급하면 합산해 1,000엔 미만을 절사하고, 상한도 합산액으로 판정합니다. (근거: 日本年金機構「賞与にかかる保険料はどのように計算するのですか。」, <a href="https://www.nenkin.go.jp/section/faq/kounen/hokenryo/shoyokeisan.html">https://www.nenkin.go.jp/section/faq/kounen/hokenryo/shoyokeisan.html</a> / 日本年金機構「従業員に賞与を支給したときの手続き」, <a href="https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20141203.html">https://www.nenkin.go.jp/service/kounen/hokenryo/hoshu/20141203.html</a>)</li>
+<li><strong>월급보다 賞与가 &quot;덜 빠지는&quot; 이유</strong>는 ① 健康保険·厚生年金의 상한, ② 사회보험료 공제 후 금액에 算出率을 곱하는 소득세 구조 때문입니다. 반대로 <strong>상한(573만·150만 엔)을 넘는 큰 賞与</strong>는 보험료가 상한에서 멈추므로 비율상 덜 빠집니다.</li>
+<li>令和8年度(2026년)의 변경점: 健康保険料率이 福岡県 10.31%→<strong>10.11%</strong>로 내려가고(월급은 2026년 3월분=4월 납부분부터, 賞与는 <strong>지급일이 3월 1일 이후분</strong>부터), <strong>子ども・子育て支援金 0.23%</strong>가 2026년 4월분(5월 납부분)부터 새로 붙습니다. 介護保険料率은 1.59%→<strong>1.62%</strong>입니다. (근거: 協会けんぽ「令和8年度の協会けんぽの保険料率」위 / 協会けんぽ 福岡支部「ふくおかだより4月号」, <a href="https://www.kyoukaikenpo.or.jp/shibu/fukuoka/assets/dayori20260416.pdf">https://www.kyoukaikenpo.or.jp/shibu/fukuoka/assets/dayori20260416.pdf</a>)</li>
+</ul>
+<h2>2. 사회보험료 — 標準賞与額·상한·料率 (福岡県, 協会けんぽ 令和8年度)</h2>
+<h3>2-1. 料率표</h3>
+<div class="tbl"><table><thead><tr><th>항목</th><th>全額(사업주+본인) 料率</th><th><strong>본인 부담</strong></th><th>비고</th></tr></thead><tbody>
+<tr><td>健康保険(協会けんぽ 福岡)</td><td><strong>10.11%</strong></td><td><strong>5.055%</strong></td><td>令和8년 3월분(4월 납부분)부터</td></tr>
+<tr><td>子ども・子育て支援金(전국 통일)</td><td><strong>0.23%</strong></td><td><strong>0.115%</strong></td><td>令和8년 4월분(5월 납부분)부터 신설, 健康保険과 함께 징수</td></tr>
+<tr><td>介護保険(40~64세, 전국 통일)</td><td><strong>1.62%</strong></td><td><strong>0.81%</strong></td><td>介護保険第2号被保険者만</td></tr>
+<tr><td>厚生年金(전국 통일)</td><td>18.300%</td><td><strong>9.15%</strong></td><td>平成29년 9월분부터 요율 그대로</td></tr>
+<tr><td>雇用保険(일반의 사업)</td><td>13.5/1,000 중 노동자 5/1,000</td><td><strong>5/1,000</strong></td><td>令和8년 4월 1일~令和9년 3월 31일</td></tr>
+<tr><td><strong>합계(본인 부담률)</strong></td><td>—</td><td><strong>14.82%</strong>(40세 미만) / <strong>15.63%</strong>(40~64세)</td><td>賞与 총액이 아닌 <strong>標準賞与額</strong> 기준(雇用保険만 총액)</td></tr>
+</tbody></table></div>
+<p>(근거: 協会けんぽ「令和8年度の協会けんぽの保険料率」위 / 協会けんぽ「保険料額表(福岡支部)」위 / こども家庭庁「子ども・子育て支援金制度について」위 / 厚生労働省「令和8年度 雇用保険料率のご案内」위)</p>
+<ul>
+<li>協会けんぽ 福岡支部 保険料額表의 「賞与に係る保険料額」: *賞与額から1,000円未満の端数を切り捨てた額（標準賞与額)に、保険料率を乗じた額* — 月給の等級表(標準報酬月額)은 쓰지 않습니다. (근거: 協会けんぽ「保険料額表(福岡支部)」注記, <a href="https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf">https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf</a>)</li>
+<li><strong>본인 부담 端数 처리</strong>: 회사가 급여(賞与)에서 본인 부담분을 공제할 때는 <strong>円未満 50銭以下切捨て·50銭超切上げ</strong>입니다(協会けんぽ 保険料額表 注記 ①). 예: 標準賞与額 730,000 × 5.055% = 36,901.5엔 → 50銭ちょうど는 切捨て로 <strong>36,901엔</strong>.</li>
+<li>子ども・子育て支援金은 「標準報酬月額(또는 標準賞与額) × 支援金率 0.23%, 기본적으로 절반은 기업 부담」이라 <strong>賞与에서도 標準賞与額 × 0.23%의 절반(0.115%)</strong>을 냅니다. (근거: こども家庭庁「子ども・子育て支援金制度について」위 / こども家庭庁 リーフレット(事業主), <a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/fb3dbb28-102a-4840-90a5-00ad2e0d117f/ae51fa59/20260324policies-kodomokosodateshienkinseido-14.pdf">https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/fb3dbb28-102a-4840-90a5-00ad2e0d117f/ae51fa59/20260324policies-kodomokosodateshienkinseido-14.pdf</a>)</li>
+</ul>
+<h3>2-2. 標準賞与額와 상한</h3>
+<div class="tbl"><table><thead><tr><th>구분</th><th>정하는 방법</th><th>상한</th></tr></thead><tbody>
+<tr><td>標準賞与額</td><td>賞与支給額(세전 총지급액)에서 <strong>1,000엔 미만 절사</strong>. 같은 달 2회 이상이면 합산 후 절사</td><td>—</td></tr>
+<tr><td>健康保険·介護保険·子ども・子育て支援金</td><td>標準賞与額 × 料率</td><td><strong>年度(4월 1일~다음 해 3월 31일) 누계 573만 엔</strong>. 초과하면 그 달 標準賞与額을 573만 엔까지 남은 만큼으로 결정하고, 그 年度의 다음 달 이후 賞与는 標準賞与額 0</td></tr>
+<tr><td>厚生年金(및 子ども・子育て拠出金 — 사업주만 부담)</td><td>標準賞与額 × 料率</td><td><strong>1개월 150만 엔</strong>(같은 달에 2회 이상이면 합산액에 적용)</td></tr>
+<tr><td>雇用保険</td><td>賞与 총액 × 5/1,000</td><td>상한 없음(1,000엔 절사 없음)</td></tr>
+</tbody></table></div>
+<p>(근거: 協会けんぽ「保険料額表(福岡支部)」注記「賞与に係る保険料額」위 / 日本年金機構「賞与にかかる保険料はどのように計算するのですか。」위 / 日本年金機構「従業員に賞与を支給したときの手続き」위 / 弥生「社会保険料や源泉所得税の会計処理（実務処理）」, <a href="https://www.yayoi-kk.co.jp/content/dam/yayoi-corp/yschool/download/d_file/gakusyushien/lsc4-2.pdf">https://www.yayoi-kk.co.jp/content/dam/yayoi-corp/yschool/download/d_file/gakusyushien/lsc4-2.pdf</a>)</p>
+<ul>
+<li><strong>상한의 기준이 둘이 다릅니다</strong>: 健康保険 쪽은 &quot;그 年度에 이미 받은 標準賞与額의 합계 573만 엔&quot;, 厚生年金 쪽은 &quot;그 달 150만 엔&quot;입니다. 같은 賞与라도 健康保険은 덜 깎이고 厚生年金만 깎이는 금액이 생길 수 있습니다.</li>
+<li>賞与 500,000엔이면 標準賞与額 500,000엔(절사 없음). 賞与 500,999엔이면 標準賞与額 500,000엔이지만, <strong>雇用保険만은 총액 500,999엔 기준</strong>(2,504.995 → 2,505엔)입니다. (4절 예시 H)</li>
+<li>出産·育児休業 등으로 보험료가 면제되는 기간에 받은 賞与도 標準賞与額에는 들어가 年度 누계에 더해집니다. (근거: 日本年金機構「従業員に賞与を支給したときの手続き」위)</li>
+</ul>
+<h2>3. 소득세 — 「賞与に対する源泉徴収税額の算出率の表」 (令和8年分)</h2>
+<h3>3-1. 계산 순서 (扶養控除等申告書를 제출한 경우 = 甲欄)</h3>
+<ol>
+<li><strong>전월(賞与를 제외한 지난달) 급여</strong>에서 사회보험료 등(社会保険料·小規模企業共済等掛金)을 뺀 금액을 구합니다.</li>
+<li>그 금액과 <strong>扶養親族等의 수</strong>로 算出率表(甲欄)의 행을 찾아 <strong>率</strong>을 정합니다.</li>
+<li><strong>(賞与 − 社会保険料等) × 率</strong> — 1엔 미만 절사.</li>
+</ol>
+<p>(근거: 国税庁「No.2523 賞与に対する源泉徴収」위 / 国税庁「No.2511 税額表の種類と使い方」, <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2511.htm">https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2511.htm</a>)</p>
+<ul>
+<li><strong>率에는 復興特別所得税(基準所得税額의 2.1%)가 이미 포함</strong>되어 있습니다. 国税庁 令和8年分 源泉徴収税額表은 &quot;所得税と復興特別所得税を併せて源泉徴収する際に使用するもの&quot;이고, 算出率表의 2.042% = 2% × 1.021, 45.945% = 45% × 1.021입니다. <strong>표의 率에 ×1.021을 또 곱하면 이중 과세</strong>입니다. (근거: 国税庁「令和8年分 源泉徴収税額表」위 / 算出率表 PDF 위)</li>
+<li>国税庁 예시: 전월 社保後 급여 285,454엔·扶養 3명 → 率 2.042%, 賞与(社保後) 389,558엔 × 2.042% = 7,954엔(1엔 미만 절사). (근거: 国税庁 No.2523 위)</li>
+<li><strong>예외</strong>: ① 전월에 급여 지급이 없는 경우, ② 賞与(社保後)가 전월 급여(社保後)의 <strong>10배를 초과</strong>하는 경우에는 算出率表 대신 <strong>月額表</strong>로 계산합니다(賞与 ÷ 6 또는 12 + 전월 급여 → 月額表 → 차액 × 6 또는 12). ③ 扶養控除等申告書를 제출하지 않았으면 <strong>乙欄</strong>입니다. (근거: 国税庁 No.2523 위 / 算出率表 PDF 備考)</li>
+<li>国税庁은 &quot;令和9年分以後の算出率の表や月額表は改正されています&quot;라고 안내합니다(令和9년분부터는 所得税 + 防衛特別所得税 + 復興特別所得税). 2027년 지급분부터는 새 표를 확인하세요. (근거: 国税庁 No.2523 위)</li>
+</ul>
+<h3>3-2. 令和8年分 算出率表 — 甲欄·扶養親族等 0人 (전체 행)</h3>
+<div class="tbl"><table><thead><tr><th>賞与에 곱할 率</th><th>전월의 사회보험료 등 공제 후 급여 (이상~미만)</th></tr></thead><tbody>
+<tr><td>0.000%</td><td>82,000엔 미만</td></tr>
+<tr><td>2.042%</td><td>82,000 ~ 94,000</td></tr>
+<tr><td>4.084%</td><td>94,000 ~ 260,000</td></tr>
+<tr><td>6.126%</td><td>260,000 ~ 309,000</td></tr>
+<tr><td>8.168%</td><td>309,000 ~ 342,000</td></tr>
+<tr><td>10.210%</td><td>342,000 ~ 372,000</td></tr>
+<tr><td>12.252%</td><td>372,000 ~ 402,000</td></tr>
+<tr><td>14.294%</td><td>402,000 ~ 433,000</td></tr>
+<tr><td>16.336%</td><td>433,000 ~ 520,000</td></tr>
+<tr><td>18.378%</td><td>520,000 ~ 605,000</td></tr>
+<tr><td>20.420%</td><td>605,000 ~ 684,000</td></tr>
+<tr><td>22.462%</td><td>684,000 ~ 715,000</td></tr>
+<tr><td>24.504%</td><td>715,000 ~ 752,000</td></tr>
+<tr><td>26.546%</td><td>752,000 ~ 795,000</td></tr>
+<tr><td>28.588%</td><td>795,000 ~ 854,000</td></tr>
+<tr><td>30.630%</td><td>854,000 ~ 922,000</td></tr>
+<tr><td>32.672%</td><td>922,000 ~ 1,318,000</td></tr>
+<tr><td>35.735%</td><td>1,318,000 ~ 1,521,000</td></tr>
+<tr><td>38.798%</td><td>1,521,000 ~ 2,621,000</td></tr>
+<tr><td>41.861%</td><td>2,621,000 ~ 3,495,000</td></tr>
+<tr><td>45.945%</td><td>3,495,000 이상</td></tr>
+</tbody></table></div>
+<p>(근거: 国税庁「賞与に対する源泉徴収税額の算出率の表（令和8年分）」(源泉徴収税額表 15~16페이지), <a href="https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/15-16.pdf">https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/data/15-16.pdf</a> / 国税庁「令和8年分 源泉徴収税額表」, <a href="https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm">https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm</a>)</p>
+<ul>
+<li>扶養親族等이 1명 이상이면 같은 率이라도 적용 구간이 올라갑니다(예: 2.042%가 1명 107,000~250,000, 2명 143,000~276,000, 3명 181,000~300,000). 乙欄은 前月 社保後 급여 224,000엔 미만 10.210%, 224,000~295,000 20.420%, 295,000~527,000 30.630%, 527,000~1,118,000 38.798%, 1,118,000 이상 45.945%입니다. (근거: 算出率表 PDF 위)</li>
+</ul>
+<h2>4. 계산 예시 — 福岡県·協会けんぽ 令和8年度·扶養 0人</h2>
+<p>월급(세전)에서 본인 사회보험료를 14.82%(40세 미만) 또는 15.63%(40~64세)로 단순 가정해 <strong>전월 社保後 급여</strong>를 구하고, 賞与는 모두 1년에 한 번 받는 500,000엔(年度 누계 상한 여유 있음)으로 봤습니다.</p>
+<div class="tbl"><table><thead><tr><th>예</th><th>조건</th><th>標準賞与額</th><th>사회보험료 (내역)</th><th>과세대상</th><th>率</th><th>소득세</th><th><strong>실수령</strong></th></tr></thead><tbody>
+<tr><td>A</td><td>40세 미만·월급 25만(社保後 212,950)</td><td>500,000</td><td><strong>74,100</strong> (健康 25,275 + 子ども 575 + 厚年 45,750 + 雇用 2,500)</td><td>425,900</td><td>4.084%</td><td>17,393</td><td><strong>408,507</strong></td></tr>
+<tr><td>B</td><td>40세 미만·월급 35만(社保後 298,130)</td><td>500,000</td><td><strong>74,100</strong> (동일)</td><td>425,900</td><td>6.126%</td><td>26,090</td><td><strong>399,810</strong></td></tr>
+<tr><td>C</td><td>40세 미만·월급 50만(社保後 425,900)</td><td>500,000</td><td><strong>74,100</strong> (동일)</td><td>425,900</td><td>14.294%</td><td>60,878</td><td><strong>365,022</strong></td></tr>
+<tr><td>D</td><td>40~64세·월급 35만(社保後 295,295)</td><td>500,000</td><td><strong>78,150</strong> (健康 25,275 + 子ども 575 + <strong>介護 4,050</strong> + 厚年 45,750 + 雇用 2,500)</td><td>421,850</td><td>6.126%</td><td>25,842</td><td><strong>396,008</strong></td></tr>
+<tr><td>E</td><td>40세 미만·賞与 <strong>2,000,000</strong>·월급 35만(社保後 298,130)</td><td>健保 2,000,000 / 厚年 <strong>1,500,000</strong></td><td><strong>250,650</strong> (健康 101,100 + 子ども 2,300 + 厚年 137,250 + 雇用 10,000)</td><td>1,749,350</td><td>6.126%</td><td>107,165</td><td><strong>1,642,185</strong></td></tr>
+<tr><td>F</td><td>40세 미만·<strong>年度 누계 5,000,000 이미 받음</strong> + 賞与 1,000,000·월급 35만</td><td>健保 <strong>730,000</strong>(상한까지) / 厚年 1,000,000</td><td><strong>134,240</strong> (健康 36,901 + 子ども 839 + 厚年 91,500 + 雇用 5,000)</td><td>865,760</td><td>6.126%</td><td>53,036</td><td><strong>812,724</strong></td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>A</strong>: 健康 500,000 × 5.055% = 25,275 / 子ども 500,000 × 0.115% = 575 / 厚年 500,000 × 9.15% = 45,750 / 雇用 500,000 × 5/1,000 = 2,500 → 74,100. 課税対象 425,900 × 4.084% = 17,393.756 → <strong>17,393</strong>. 실수령 500,000 − 74,100 − 17,393 = <strong>408,507</strong>.</li>
+<li><strong>B·C</strong>: 같은 賞与라도 전월 급여가 높을수록 算出率이 올라갑니다(6.126% → 14.294%).</li>
+<li><strong>D</strong>: 40~64세는 介護保険料 500,000 × 0.81% = 4,050이 더해져 78,150.</li>
+<li><strong>E</strong>: 厚生年金은 1개월 <strong>150만 엔</strong> 상한이 걸려 1,500,000 × 9.15% = 137,250. 健康保険 쪽은 상한(年度 573만) 여유가 있어 2,000,000 그대로. 課税対象 1,749,350은 전월 社保後 급여 298,130의 10배(2,981,300) 이하라 算出率表를 그대로 씁니다.</li>
+<li><strong>F</strong>: 年度 누계 5,000,000엔을 이미 받아 健康保険·子ども·介護의 남은 상한은 5,730,000 − 5,000,000 = <strong>730,000엔</strong>. 健康 730,000 × 5.055% = 36,901.5 → <strong>50銭以下切捨て 36,901</strong>, 子ども 839.5 → <strong>839</strong>. 厚生年金은 月 상한 150만이 안 걸려 1,000,000 × 9.15% = 91,500. (이미 年度 573만 엔을 다 채운 상태라면 健康保険·子ども는 0엔이 됩니다)</li>
+<li><strong>H (절사)</strong>: 賞与 500,999엔 → 標準賞与額 500,000엔(健康 25,275·厚年 45,750), 雇用保険만 총액 기준 2,505엔 → 사회보험료 74,105엔, 課税対象 426,894 × 4.084% = 17,434엔, 실수령 409,460엔.</li>
+<li>모든 값은 <code>work/jp-guides/_verify_16_18.py</code>로 재계산해 오차 0을 확인했습니다. 월급의 사회보험료는 標準報酬月額(等級表) 기준이라 실제 금액과 약간 다를 수 있으므로, <strong>전월 급여명세서의 社会保険料(控除額)</strong>을 그대로 쓰면 더 정확합니다.</li>
+</ul>
+<h2>5. 월급과의 비교 — 같은 50만 엔이라도 계산이 다르다</h2>
+<div class="tbl"><table><thead><tr><th></th><th>월급 500,000엔(1개월)</th><th>賞与 500,000엔</th></tr></thead><tbody>
+<tr><td>健康保険·子ども</td><td>標準報酬月額(等級表)에 따라 결정(등급 30: 500,000 → 健康 50,550·子ども 1,150·厚年 91,500 折半 25,275·575·45,750)</td><td>標準賞与額 500,000에 料率 직접 곱(25,275·575) — 결과가 같을 수 있지만 등급표가 아니라 표준보너스액 기준</td></tr>
+<tr><td>厚生年金</td><td>標準報酬月額 등급(500,000) 기준 45,750</td><td>標準賞与額 500,000 × 9.15% = 45,750 (1개월 150만 상한)</td></tr>
+<tr><td>소득세</td><td>月額表 (扶養·基礎控除 등을 반영한 급여 기준)</td><td>算出率表 (전월 社保後 급여로 率 결정 → 賞与 × 率)</td></tr>
+<tr><td>住民税</td><td>6월~다음 해 5월 매월 급여에서 特別徴収</td><td><strong>떼지 않음</strong>(전년 소득에 포함되어 다음 해 주민세로)</td></tr>
+</tbody></table></div>
+<ul>
+<li>정리하면 賞与가 월급과 다른 점은 <strong>기준액(標準賞与額 vs 標準報酬月額 等級), 상한(年度 573만·月 150만 vs 標準報酬月額 상한), 소득세 방법(算出率表 vs 月額表), 주민세 유무</strong>입니다. 금액이 같아도 결과가 달라질 수 있습니다. (근거: 協会けんぽ 保険料額表 福岡支部 令和8年度, <a href="https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf">https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf</a> / 国税庁 No.2523 위 / 福岡市「給与からの特別徴収」위)</li>
+</ul>
+<h2>6. <code>/bonus-tax/</code> 일본 보너스 세금 계산기 — 사용법과 한계</h2>
+<p>👉 <strong><a href="https://brother-jong.github.io/bonus-tax/">https://brother-jong.github.io/bonus-tax/</a></strong></p>
+<p>화면 문구: &quot;후쿠오카 협회건보 2026년도 요율과 국세청 산출률표로 상여 실수령을 계산해요.&quot; / 버튼 &quot;보너스 실수령 계산하기&quot; / 안내 &quot;전월 월급은 사회보험료를 뺀 금액을 넣으세요. 부양가족이 있으면 실제 세율이 낮아질 수 있어요.&quot;</p>
+<h3>화면 입력 칸 3개 (실제 라벨 그대로)</h3>
+<div class="tbl"><table><thead><tr><th>입력 칸</th><th>힌트</th><th>기본값</th></tr></thead><tbody>
+<tr><td>보너스 금액 (엔)</td><td><code>세전</code></td><td><strong>500000</strong></td></tr>
+<tr><td>전월 월급 (엔)</td><td><code>사회보험료 뺀 금액</code></td><td><strong>250000</strong></td></tr>
+<tr><td>40~64세 여부</td><td><code>맞으면 1, 아니면 0</code></td><td><strong>0</strong></td></tr>
+</tbody></table></div>
+<p><strong>「보너스 실수령 계산하기」</strong>를 누르면 결과 카드가 나옵니다.</p>
+<ul>
+<li><strong>배지</strong>: <code>추정치</code></li>
+<li><strong>큰 금액</strong>: <code>실수령 약 ¥…</code></li>
+<li><strong>항목 카드</strong>:</li>
+<li><code>사회보험</code> — 건강·자녀지원금·(개호)·후생연금·고용 내역과 標準賞与額</li>
+<li><code>소득세</code> — 산출률(전월 사회보험료 공제 후 급여·扶養 0人 기준, 復興特別所得税 포함)</li>
+<li><code>주민세</code> — <code>안 떼여요</code> — &quot;보너스에는 주민세가 바로 붙지 않아요&quot;</li>
+</ul>
+<h3>도구의 계산식</h3>
+<ul>
+<li>標準賞与額 = <code>보너스 1,000엔 미만 절사</code>, 健康保険·子ども・子育て支援金·介護保険은 年度 누계 상한 573만 엔, 厚生年金은 月 상한 150만 엔 안에서 계산합니다.</li>
+<li>본인 요율: 健康 5.055% + 子ども 0.115% + 介護 0.81%(40~64세만) + 厚生年金 9.15% + 雇用保険 0.5%(보너스 총액 기준). 각 보험료는 50銭 이하 절사·50銭 초과 절상으로 반올림합니다.</li>
+<li>소득세 = <code>(보너스 − 사회보험료) × 令和8年分 算出率表 率</code>(甲欄·扶養親族等 0人, 전월 사회보험료 공제 후 급여 기준, 1엔 미만 절사). 率에는 復興特別所得税가 이미 포함돼 있어 따로 곱하지 않습니다.</li>
+</ul>
+<h3>예시 재현 (도구 공식으로 검산)</h3>
+<div class="tbl"><table><thead><tr><th>입력 (보너스 / 전월 급여 / 40~64세)</th><th>사회보험</th><th>率</th><th>소득세</th><th>실수령</th></tr></thead><tbody>
+<tr><td>500,000 / 250,000 / 아니오 (기본값)</td><td>74,100</td><td>4.084%</td><td>17,393</td><td><strong>408,507</strong></td></tr>
+<tr><td>500,000 / 298,130 / 아니오</td><td>74,100</td><td>6.126%</td><td>26,090</td><td><strong>399,810</strong></td></tr>
+<tr><td>500,000 / 295,295 / 예</td><td>78,150</td><td>6.126%</td><td>25,842</td><td><strong>396,008</strong></td></tr>
+<tr><td>2,000,000 / 298,130 / 아니오</td><td>250,650</td><td>6.126%</td><td>107,165</td><td><strong>1,642,185</strong></td></tr>
+</tbody></table></div>
+<h3>이 도구를 읽을 때 꼭 알아둘 것 — 한계</h3>
+<ol>
+<li><strong>扶養親族等 0人 기준</strong>입니다. 부양가족이 있으면 같은 率의 적용 구간이 올라가 실제 소득세가 낮아질 수 있습니다.</li>
+<li><strong>年度 누계 573만 엔 상한의 기수령분</strong>을 넣을 칸이 없습니다. 같은 年度에 이미 큰 賞与를 받았다면 健康保険 쪽이 실제보다 높게 나올 수 있습니다.</li>
+<li><strong>福岡県 協会けんぽ 令和8年度 기준 고정</strong>입니다. 건강보험조합이나 다른 현은 요율이 다릅니다.</li>
+<li>전월 급여가 賞与 과세대상의 10분의 1보다 적은 경우의 별도 계산은 반영하지 않았습니다.</li>
+</ol>
+<h3>보조 도구 <code>/take-home/</code> (일본 월급 실수령 계산기)와 함께 보기</h3>
+<p>👉 <strong><a href="https://brother-jong.github.io/take-home/">https://brother-jong.github.io/take-home/</a></strong></p>
+<ul>
+<li><code>/take-home/</code>은 <strong>연봉(엔)</strong> 1칸(기본 3,600,000)으로 <strong>월급 기준</strong> 연·월 실수령을 보여주는 도구이고, <strong>賞与는 따로 계산하지 않습니다</strong>. 사회보험료는 연봉의 14.5% 추정, 주민세는 基礎控除 43만·調整控除 2,500 반영(均等割 5,000 고정) 추정입니다(자세한 한계는 11편·13편 참고).</li>
+<li>사용법: <code>/take-home/</code>으로 <strong>연간 급여의 手取り</strong>를 먼저 보고, 다음 해 6월부터 빠질 주민세는 13편(<code>/resident-tax/</code>)에서, 그리고 <strong>6월·12월 賞与에서 빠질 돈은 <code>/bonus-tax/</code></strong>으로 따로 확인하는 식으로 나눠 쓰면 좋습니다.</li>
+</ul>
+<h2>7. 주의점·법률/세무 면책 안내</h2>
+<ul>
+<li>이 글의 料率은 <strong>福岡県(協会けんぽ 福岡支部) 令和8年度</strong> 기준입니다. 다른 도도부현은 健康保険料率이 다르고(東京 9.85%, 大阪 10.13% 등), 健康保険組合이 있는 회사는 料率이 다릅니다. (근거: 協会けんぽ「令和8年度都道府県単位保険料率」위)</li>
+<li>賞与는 1년에 3회 이하가 원칙이고, 4회 이상 지급되면 標準報酬月額의 대상이 됩니다. 연말 조정·확정 신고로 정산되므로 실제 세액은 연간 소득·공제에 따라 달라집니다. (근거: 日本年金機構「従業員に賞与を支給したときの手続き」위 / 国税庁 No.2523 위)</li>
+<li>令和9년분(2027년 지급분)부터 算出率表·月額表가 바뀌고 防衛特別所得税가 추가됩니다. 令和8年分 표를 2027년 賞与에 그대로 쓰면 안 됩니다. (근거: 国税庁 No.2523 위)</li>
+<li>이 글과 도구는 <strong>참고용 目安</strong>이며 세무·노무 자문이 아닙니다. 개별 사안은 회사 급여담당, 관할 세무서, 세무사·사회보험노무사에게 확인하세요.</li>
+</ul>
+<h2>자주 묻는 질문</h2>
+<p><strong>Q1. 일본 보너스에서 월급보다 보험료·세금이 다르게 빠지는 이유는 무엇인가요?</strong> <strong>① 사회보험료는 標準報酬月額 等級表가 아니라 賞与에서 1,000엔 미만을 버린 標準賞与額에 料率을 직접 곱하고</strong>(健康保険·介護·子どもは 年度 누계 573만 엔, 厚生年金은 1개월 150만 엔이 상한), <strong>② 소득세는 月額表가 아니라 「賞与に対する源泉徴収税額の算出率の表」로 전월 급여(사회보험료 공제 후) 기준 率을 곱하며</strong>(率에 復興特別所得税 2.1% 포함, ×1.021 추가 금지), <strong>③ 住民税는 賞与에서 떼지 않고</strong> 전년 소득으로 다음 해 6월부터 월급에서 빠집니다. (근거: 協会けんぽ「保険料額表(福岡支部)」注記, <a href="https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf">https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf</a> / 国税庁 No.2523, <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm">https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm</a> / 福岡市「給与からの特別徴収」, <a href="https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/kojinshiminkenminzei/kyuyo_tokucho.html">https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/kojinshiminkenminzei/kyuyo_tokucho.html</a>)</p>
+<p><strong>Q2. 福岡県에서 賞与 500,000엔을 받으면 실수령은 얼마인가요? (40세 미만·扶養 없음)</strong> 전월 사회보험료 공제 후 급여에 따라 소득세율이 달라집니다. 전월 社保後 급여 250,000엔이면 率 4.084%로 소득세 17,393엔·실수령 <strong>408,507엔</strong>, 350,000엔이면 6.126%로 26,090엔·<strong>399,810엔</strong>, 500,000엔이면 14.294%로 60,878엔·<strong>365,022엔</strong>입니다. 사회보험료는 74,100엔(健康 25,275 + 子ども 575 + 厚年 45,750 + 雇用 2,500)이고, 40~64세는 介護保険 4,050엔이 더해져 396,008엔(전월 350,000 기준)입니다. (아래 4절·<code>_verify_16_18.py</code> 검산 / 근거: 協会けんぽ·国税庁 위)</p>
+<p><strong>Q3. 賞与에 붙는 573만 엔·150만 엔 상한과 子ども・子育て支援金은 어떻게 적용되나요?</strong> 健康保険·介護保険·子ども・子育て支援金은 <strong>年度(4월 1일~다음 해 3월 31일) 누계 573만 엔</strong>이 상한이고, 厚生年金(과 사업주가 내는 子ども・子育て拠出金)은 <strong>1개월 150만 엔</strong>이 상한입니다. 예를 들어 같은 年度에 이미 標準賞与額 5,000,000엔을 받았다면 다음 賞与 1,000,000엔에서 健康保険·子ども가 붙는 標準賞与額은 <strong>730,000엔</strong>만 남고, 厚生年金은 1,000,000엔 그대로입니다(月 150만 상한 내). 子ども・子育て支援金은 2026년 4월분(5월 납부분)부터 <strong>0.23%(본인 0.115%)</strong>가 標準賞与額에 붙습니다. (근거: 協会けんぽ「保険料額表(福岡支部)」注記, <a href="https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf">https://www.kyoukaikenpo.or.jp/assets/R8_40fukuoka.pdf</a> / 日本年金機構「賞与にかかる保険料はどのように計算するのですか。」, <a href="https://www.nenkin.go.jp/section/faq/kounen/hokenryo/shoyokeisan.html">https://www.nenkin.go.jp/section/faq/kounen/hokenryo/shoyokeisan.html</a> / こども家庭庁「子ども・子育て支援金制度について」, <a href="https://www.cfa.go.jp/policies/kodomokosodateshienkinseido">https://www.cfa.go.jp/policies/kodomokosodateshienkinseido</a>)</p>
+</article></main></body></html>

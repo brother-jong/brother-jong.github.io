@@ -1,0 +1,145 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="九州電力 從量電灯B(規制料金)의 요금 구조를 공식 자료로 정리합니다. 2026년 11월 1일 사용분부터 바뀐 基本料金(10A 441.69~60A 2,650.14엔)·電力量料金 3단계(18.33/23.93/26.93엔), 2026년 12월분 燃料費等調整単価 1.94엔(燃料費調整 1.86+離島 0.08), 2027년 1월분 0.94엔(국가 지원 −1.00엔 포함), 2026년도 再エネ賦課金 4.18엔, 口座振替割引 55엔, 150/250/350 kWh 예시 재검산, /electricity/ 계산기의 한계와 /moving/ 연동까지 안내합니다."><meta property="og:title" content="일본 전기요금(九州電力 從量電灯B)은 어떻게 계산될까? 2026년 11월 개정 단가·12월분 청구 (2026)"><meta property="og:description" content="九州電力 從量電灯B(規制料金)의 요금 구조를 공식 자료로 정리합니다. 2026년 11월 1일 사용분부터 바뀐 基本料金(10A 441.69~60A 2,650.14엔)·電力量料金 3단계(18.33/23.93/26.93엔), 2026년 12월분 燃料費等調整単価 1.94엔(燃料費調整 1.86+離島 0.08), 2027년 1월분 0.94엔(국가 지원 −1.00엔 포함), 2026년도 再エネ賦課金 4.18엔, 口座振替割引 55엔, 150/250/350 kWh 예시 재검산, /electricity/ 계산기의 한계와 /moving/ 연동까지 안내합니다."><meta property="og:type" content="article"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://brother-jong.github.io/guide/japan-electricity-bill-guide/"><title>일본 전기요금(九州電力 從量電灯B)은 어떻게 계산될까? 2026년 11월 개정 단가·12월분 청구 (2026)</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px;line-height:1.75}h1{font-size:27px;line-height:1.35}h2{font-size:21px;margin-top:34px}h3{font-size:17px;margin-top:24px}a{color:#2457e6;word-break:break-all}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #e2e7f2;padding:8px;text-align:left;vertical-align:top}th{background:#eef2fb}pre{background:#172033;color:#fff;padding:14px;border-radius:12px;white-space:pre-wrap;font-size:14px;line-height:1.6}code{background:#edf1fb;padding:1px 5px;border-radius:5px}.cta{display:block;background:#2457e6;color:#fff;text-align:center;padding:14px;border-radius:12px;font-weight:800;text-decoration:none;margin:18px 0}.note{font-size:12px;color:#7a8499}.back{font-size:14px}blockquote{margin:14px 0;padding:12px 14px;background:#eef2fb;border-radius:12px}</style></head><body><main><p class="back"><a href="/">← 일본 생활 도구 모음</a> · <a href="/guide/">안내 글 목록</a></p><article class="card"><h1>일본 전기요금(九州電力 從量電灯B)은 어떻게 계산될까? 2026년 11월 개정 단가·12월분 청구 (2026)</h1>
+<p>결론부터 말하면, 九州電力의 規制料金 <strong>從量電灯B</strong>(特定小売供給約款)는 <strong>基本料金(계약 암페어별) + 電力量料金(3단계) ± 燃料費等調整額 − 口座振替割引 55엔 + 再エネ賦課金</strong>으로 계산합니다. 2026년 12월 26일 현재 적용 중인 숫자는 이렇습니다.</p>
+<a class="cta" href="/electricity/">관련 계산 도구 바로 쓰기</a>
+<ul>
+<li><strong>料金単価(2026년 11월 1일 사용분부터)</strong>: 基本料金 10A <strong>441.69엔</strong> / 20A 883.38 / 30A <strong>1,325.07</strong> / 40A 1,766.76 / 60A 2,650.14, 電力量料金은 最初의 120kWh까지 <strong>18.33엔</strong>·121~300kWh <strong>23.93엔</strong>·301kWh 이상 <strong>26.93엔</strong>/kWh(모두 消費税 등 상당액 포함). 2026년 10월 31일까지는 基本 10A 316.24엔·30A 948.72엔, 電力量 18.37/23.97/26.97엔이었습니다. (근거: 九州電力「従量電灯B」, <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a> / 九州電力「託送料金見直しを反映した新たな電気料金単価を設定します」2026년 9월 28일, <a href="https://www.kyuden.co.jp/press/2026/h260928-1.html">https://www.kyuden.co.jp/press/2026/h260928-1.html</a>)</li>
+<li><strong>燃料費等調整単価</strong>: <strong>2026년 12월분 +1.94엔/kWh</strong>(燃料費調整 1.86 + 離島ユニバーサルサービス調整 0.08), <strong>2027년 1월분 +0.94엔/kWh</strong>(1.86 − 국가 「電気・ガス料金支援」 할인 1.00 + 0.08). 平均燃料価格이 上限(41,100엔/kL)을 넘어 上限으로 계산된 상태입니다. (근거: 九州電力「2026年12月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261029-1.html">https://www.kyuden.co.jp/press/2026/h261029-1.html</a> / 九州電力「2027年1月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261127c-1.html">https://www.kyuden.co.jp/press/2026/h261127c-1.html</a> / 九州電力「燃料費調整単価（低圧供給2026年12月分）」, <a href="https://customer.kyuden.co.jp/ja/electricity/system/adjustment-past/202612.html">https://customer.kyuden.co.jp/ja/electricity/system/adjustment-past/202612.html</a> / 九州電力「燃料費調整単価（低圧供給2027年1月分）」, <a href="https://customer.kyuden.co.jp/ja/electricity/system/adjustment-past/202701.html">https://customer.kyuden.co.jp/ja/electricity/system/adjustment-past/202701.html</a>)</li>
+<li><strong>再エネ賦課金</strong>: <strong>2026년도 4.18엔/kWh</strong> (2026년 5월 검침분~2027년 4월 검침분; 2025년도 3.98엔에서 +0.20엔). (근거: 経済産業省「2026年度の賦課金単価」2026년 3월 19일, <a href="https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html">https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html</a> / 九州電力「再生可能エネルギー発電促進賦課金」, <a href="https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html">https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html</a>)</li>
+<li>예: <strong>30A·250kWh·口座振替割引 적용</strong>이면 2026년 <strong>12월분 8,110엔</strong>, <strong>2027년 1월분 7,860엔</strong>입니다(九州電力 발표 수치와 일치). 150kWh는 12월분 <strong>5,105엔</strong>·1월분 <strong>4,955엔</strong>, 350kWh는 <strong>11,265엔</strong>·<strong>10,915엔</strong>입니다. (아래 5절 계산 예시·<code>_verify_16_18.py</code> 검산)</li>
+</ul>
+<p><code>/electricity/</code>(일본 전기요금 계산기)는 <strong>한 달 사용량·계약 암페어·연료비 등 조정 단가·계좌이체 할인 여부</strong> 4칸으로 금액을 보여줍니다. 2026년 11월 1일 개정 단가(基本 10A 441.69엔, 18.33/23.93/26.93엔), 燃料費等調整額, 再エ네賦課金 4.18엔/kWh, 口座振替割引 55엔을 반영했습니다. (자세한 한계는 6절)</p>
+<p>이 글은 2026년 12월 26일 기준으로 확인한 九州電力·経済産業省 공개 자료를 정리한 참고 자료이며 계약·요금 자문이 아닙니다. 실제 청구액은 검침표(ご使用量)와 九州電力의 請求書가 기준입니다.</p>
+<h2>1. 從量電灯B 요금 구조와 계산 순서</h2>
+<p><strong>電気料金 = 基本料金 + 電力量料金(3단계) ± 燃料費等調整額 − 口座振替割引額 + 再エネ賦課金</strong></p>
+<div class="tbl"><table><thead><tr><th>항목</th><th>정하는 방법</th><th>2026년 12월 현재</th></tr></thead><tbody>
+<tr><td>基本料金</td><td>계약 암페어(A)별 월 정액</td><td>10A 441.69 ~ 60A 2,650.14엔 (2절 표)</td></tr>
+<tr><td>電力量料金</td><td>한 달 사용량을 3구간으로 나눠 각 단가 적용</td><td>~120kWh 18.33 / 121~300kWh 23.93 / 301kWh~ 26.93엔</td></tr>
+<tr><td>燃料費等調整額</td><td>(燃料費調整単価 + 離島ユニバーサルサービス調整単価) × 사용량</td><td>12월분 +1.94엔/kWh, 1월분 +0.94엔/kWh</td></tr>
+<tr><td>口座振替割引額</td><td>계좌이체 납부 시 월 <strong>55.00엔</strong> 할인</td><td>−55엔 (첫 달·최종 청구·口座振替日指定 서비스는 대상 외)</td></tr>
+<tr><td>再エネ賦課金</td><td>再エネ賦課金単価 × 사용량</td><td>2026년도 4.18엔/kWh</td></tr>
+<tr><td>最低月額料金</td><td>基本+電力量이 이보다 낮으면 이 금액(再エネ賦課金 별도)</td><td>397.58엔 (0kWh이면 基本料金 半額)</td></tr>
+<tr><td>端数</td><td>電気料金·再エネ賦課金은 <strong>円未満切捨て</strong></td><td>—</td></tr>
+</tbody></table></div>
+<p>(근거: 九州電力「従量電灯B」, <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a> / 九州電力「燃料費調整制度」, <a href="https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html">https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html</a> / 九州電力「特定小売供給約款（2026年11月1日実施）」, <a href="https://customer.kyuden.co.jp/download/pdf/application/application_electricity_general_20261101.pdf">https://customer.kyuden.co.jp/download/pdf/application/application_electricity_general_20261101.pdf</a>)</p>
+<ul>
+<li><strong>対象</strong>: 계약 전류 <strong>10A 이상 60A 이하</strong>의 가정용(전灯·소형기기). 월 55円 할인은 「当月の料金に対する割引は、前月の料金が1回目の振替日に引き落とされた場合に適用」, 처음 계좌이체로 낸 달의 요금·최종 청구·口座振替日指定サービス利用자는 대상이 아닙니다. (근거: 九州電力「従量電灯B」위)</li>
+<li><strong>계산 순서</strong> (九州電力 공식 예시와 같은 순서): ① 基本料金 ② 第1段階(120kWh까지) ③ 第2段階(120 초과 300까지) ④ 第3段階(300 초과) ⑤ 燃料費等調整額 ⑥ ②~⑤ 합계 ⑦ −口座振替割引 ⑧ ①+⑥+⑦ → 円未満切捨て ⑨ 再エネ賦課金(4.18 × kWh, 円未満切捨て) ⑩ ⑧+⑨ = お支払い額. (근거: 九州電力「従量電灯B」計算例, <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a>)</li>
+</ul>
+<h2>2. 料金単価 — 2026년 11월 1일 사용분부터 (신·구 비교)</h2>
+<div class="tbl"><table><thead><tr><th>구분</th><th>단위</th><th>~2026년 10월 31일</th><th><strong>2026년 11월 1일부터</strong></th></tr></thead><tbody>
+<tr><td>基本料金 10A</td><td>1契約 1월</td><td>316.24</td><td><strong>441.69</strong></td></tr>
+<tr><td>基本料金 15A</td><td>〃</td><td>474.36</td><td><strong>662.54</strong></td></tr>
+<tr><td>基本料金 20A</td><td>〃</td><td>632.48</td><td><strong>883.38</strong></td></tr>
+<tr><td>基本料金 30A</td><td>〃</td><td>948.72</td><td><strong>1,325.07</strong></td></tr>
+<tr><td>基本料金 40A</td><td>〃</td><td>1,264.96</td><td><strong>1,766.76</strong></td></tr>
+<tr><td>基本料金 50A</td><td>〃</td><td>1,581.20</td><td><strong>2,208.45</strong></td></tr>
+<tr><td>基本料金 60A</td><td>〃</td><td>1,897.44</td><td><strong>2,650.14</strong></td></tr>
+<tr><td>電力量料金 最初의 120kWh까지</td><td>1kWh</td><td>18.37</td><td><strong>18.33</strong></td></tr>
+<tr><td>電力量料金 121kWh~300kWh까지</td><td>〃</td><td>23.97</td><td><strong>23.93</strong></td></tr>
+<tr><td>電力量料金 301kWh~</td><td>〃</td><td>26.97</td><td><strong>26.93</strong></td></tr>
+<tr><td>最低月額料金</td><td>1契約</td><td>335.34</td><td><strong>397.58</strong></td></tr>
+</tbody></table></div>
+<p>(근거: 九州電力「従量電灯B」料金単価표(2026년 11월 1일부터), <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a> / 九州電力「特定小売供給約款（2026年11月1日実施）変更届出書」, <a href="https://customer.kyuden.co.jp/download/pdf/application/application_electricity_general_20261101.pdf">https://customer.kyuden.co.jp/download/pdf/application/application_electricity_general_20261101.pdf</a>)</p>
+<ul>
+<li><strong>적용 시점</strong>: <strong>2026년 11월 1일 사용분부터</strong>. 2026년 11월분(10월 검침일~11월 검침일 전일 사용분)은 11월 1일 전후의 일수·사용량에 따라 <strong>日割計算</strong>됩니다. 改定 이유는 一般送配電事業者의 託送料金 見直し 반영입니다. 九州電力 참고(30A·250kWh 모델): 旧料金 6,876엔 → 新料金 7,243엔(+367엔; 10월분 燃調·국가 지원 ▲3.50엔/kWh 포함 기준). (근거: 九州電力「託送料金見直しを反映した新たな電気料金単価を設定します」, <a href="https://www.kyuden.co.jp/press/2026/h260928-1.html">https://www.kyuden.co.jp/press/2026/h260928-1.html</a>)</li>
+<li>単価는 모두 <strong>消費税 등 상당액 포함</strong>입니다. 0kWh인 달의 基本料金은 半額, 基本料金+電力量料金이 最低月額料金(397.58엔)을 밑돌면 <strong>最低月額料金 + 再エネ賦課金</strong>이 청구됩니다. (근거: 九州電力「従量電灯B」위)</li>
+</ul>
+<h2>3. 燃料費等調整額 — 適用 월과 単価</h2>
+<div class="tbl"><table><thead><tr><th>適用 月分</th><th>使った 달</th><th>燃料費調整単価</th><th>国の支援 할인</th><th>離島ユニバーサル</th><th><strong>합계</strong></th><th>平均燃料価格</th></tr></thead><tbody>
+<tr><td><strong>2026년 12월분</strong></td><td>2026년 11월 사용분</td><td>1.86엔</td><td>—</td><td>0.08엔</td><td><strong>+1.94엔/kWh</strong></td><td>47,700엔/kL → 上限 41,100 적용</td></tr>
+<tr><td><strong>2027년 1월분</strong></td><td>2026년 12월 사용분</td><td>1.86엔</td><td><strong>−1.00엔</strong></td><td>0.08엔</td><td><strong>+0.94엔/kWh</strong></td><td>48,300엔/kL → 上限 41,100 적용</td></tr>
+<tr><td>2027년 2~3월분 (참고)</td><td>2027년 1~2월 사용분</td><td>(매월 발표)</td><td><strong>−4.50엔</strong> (저압)</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+<p>(근거: 九州電力「2026年12月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261029-1.html">https://www.kyuden.co.jp/press/2026/h261029-1.html</a> / 九州電力「2027年1月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261127c-1.html">https://www.kyuden.co.jp/press/2026/h261127c-1.html</a> / 九州電力「燃料費調整制度」, <a href="https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html">https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html</a> / 九州電力「2027年1月分~3月分の電気・都市ガス料金の特別措置」, <a href="https://www.kyuden.co.jp/press/2026/h261111b-1.html">https://www.kyuden.co.jp/press/2026/h261111b-1.html</a>)</p>
+<ul>
+<li><strong>燃料費等調整額 = (燃料費調整単価 + 離島ユニバーサルサービス調整単価) × 사용량</strong>. 単価는 매월 바뀝니다(3개월 평균 燃料価格으로 계산). (근거: 九州電力「燃料費調整制度」위)</li>
+<li><strong>上限</strong>: 規制料金(特定小売供給約款)은 平均燃料価格이 基準燃料価格의 1.5배(<strong>41,100엔/kL</strong>)를 넘으면 41,100엔/kL로 계산합니다. 2026년 12월분(47,700엔/kL)·2027년 1월분(48,300엔/kL) 모두 上限이 적용되고 있습니다. (근거: 九州電力 press 2026-10-29·2026-11-27 위)</li>
+<li><strong>国の「電気・ガス料金支援」</strong>: 2027년 1월분~3월분(2026년 12월~2027년 2월 사용분)에 低圧 −1.00엔/kWh(1월분), <strong>−4.50엔/kWh(2~3월분)</strong> 할인이 燃料費調整単価에서 차감됩니다. 申込み 불필요. (근거: 九州電力「2027年1月分~3月分の電気・都市ガス料金の特別措置」위 / 九州電力「燃料費調整制度」위)</li>
+</ul>
+<h2>4. 再エネ賦課金 (2026년도)</h2>
+<div class="tbl"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>単価</td><td><strong>4.18엔/kWh</strong> (전국 통일, 消費税込)</td></tr>
+<tr><td>適用 기간</td><td><strong>2026년 5월 검침분~2027년 4월 검침분</strong></td></tr>
+<tr><td>전년도</td><td>3.98엔/kWh (2025년 5월 검침분~2026년 4월 검침분)</td></tr>
+<tr><td>계산</td><td>再エネ賦課金単価 × 사용량(kWh), 円未満切捨て</td></tr>
+</tbody></table></div>
+<p>(근거: 経済産業省「再生可能エネルギーのFIT制度・FIP制度における2026年度以降の買取価格等と2026年度の賦課金単価を設定します」2026년 3월 19일, <a href="https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html">https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html</a> / 九州電力「再生可能エネルギー発電促進賦課金」, <a href="https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html">https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html</a>)</p>
+<ul>
+<li>国(経済産業省)이 2026년 3월 19일 발표한 2026년도 単価가 4.18엔/kWh로, 標準家庭(월 400kWh) 모델이면 월 1,672엔·연 20,064엔입니다. (근거: 経産省 press 위)</li>
+</ul>
+<h2>5. 사용량별 계산 예시 — 30A, 口座振替割引 적용 (Python 재검산)</h2>
+<h3>5-1. 2026년 12월분 (燃料費等調整 +1.94엔/kWh, 再エネ賦課金 4.18엔/kWh)</h3>
+<div class="tbl"><table><thead><tr><th>사용량</th><th>基本料金</th><th>電力量料金 (내역)</th><th>燃料費等調整額</th><th>−口座振替割引</th><th>小計(円未満切捨て)</th><th>再エネ賦課金</th><th><strong>お支払い額</strong></th></tr></thead><tbody>
+<tr><td><strong>150kWh</strong></td><td>1,325.07</td><td>2,917.50 (120×18.33=2,199.60 + 30×23.93=717.90)</td><td>291.00 (1.94×150)</td><td>−55</td><td>4,478</td><td>627 (4.18×150)</td><td><strong>5,105엔</strong></td></tr>
+<tr><td><strong>250kWh</strong></td><td>1,325.07</td><td>5,310.50 (2,199.60 + 130×23.93=3,110.90)</td><td>485.00 (1.94×250)</td><td>−55</td><td>7,065</td><td>1,045 (4.18×250)</td><td><strong>8,110엔</strong></td></tr>
+<tr><td><strong>350kWh</strong></td><td>1,325.07</td><td>7,853.50 (2,199.60 + 4,307.40 + 50×26.93=1,346.50)</td><td>679.00 (1.94×350)</td><td>−55</td><td>9,802</td><td>1,463 (4.18×350)</td><td><strong>11,265엔</strong></td></tr>
+</tbody></table></div>
+<h3>5-2. 2027년 1월분 (燃料費等調整 +0.94엔/kWh — 국가 지원 −1.00엔 반영)</h3>
+<div class="tbl"><table><thead><tr><th>사용량</th><th>燃料費等調整額</th><th>小計</th><th>再エネ賦課金</th><th><strong>お支払い額</strong></th></tr></thead><tbody>
+<tr><td>150kWh</td><td>141.00 (0.94×150)</td><td>4,328</td><td>627</td><td><strong>4,955엔</strong></td></tr>
+<tr><td>250kWh</td><td>235.00 (0.94×250)</td><td>6,815</td><td>1,045</td><td><strong>7,860엔</strong></td></tr>
+<tr><td>350kWh</td><td>329.00 (0.94×350)</td><td>9,452</td><td>1,463</td><td><strong>10,915엔</strong></td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>검산</strong>: 九州電力 공식 예시(従量電灯B·30A·250kWh·口座振替割引, 燃料費等調整 0円 가정)는 基本 1,325.07 + 電力量 5,310.50 − 55 = 6,580.57 → 6,580 + 再エネ 1,045 = <strong>7,625엔</strong>인데, 같은 식으로 재계산하면 7,625엔이 그대로 나옵니다. 여기에 12월분 燃調 1.94엔(485엔)을 더하면 <strong>8,110엔</strong>, 1월분 0.94엔(235엔)을 더하면 <strong>7,860엔</strong>으로 九州電力 발표 수치와 정확히 일치합니다. (근거: 九州電力「従量電灯B」계산예 / 九州電力 press 2026-10-29(12월분 8,110엔)·2026-11-27(1월분 7,860엔) / <code>_verify_16_18.py</code> [18-1])</li>
+<li><strong>계약 암페어별(250kWh·12월분)</strong>: 20A <strong>7,668엔</strong>(883.38 + 5,310.50 + 485 − 55 = 6,623 + 1,045), 30A 8,110엔, 40A <strong>8,552엔</strong>(1,766.76 + … = 7,507 + 1,045). 口座振替割引이 없으면(편의점 납부 등) 30A·250kWh 12월분은 <strong>8,165엔</strong>(+55엔)입니다.</li>
+<li><strong>새벽·심야 등 시간대 할인 없음</strong>: 從量電灯B는 계절·시간대 관계없이 사용량 구간별 단가만 적용합니다. (근거: 九州電力「従量電灯B」위 &quot;季節や時間帯に関係なく、ご使用量ごとに単価を段階的に設定&quot;)</li>
+<li>모든 값은 <code>work/jp-guides/_verify_16_18.py</code> [18-1]~[18-4]에서 오차 0을 확인했습니다.</li>
+</ul>
+<h2>6. <code>/electricity/</code> 일본 전기요금 계산기 — 사용법과 한계</h2>
+<p>👉 <strong><a href="https://brother-jong.github.io/electricity/">https://brother-jong.github.io/electricity/</a></strong></p>
+<p>화면 문구: &quot;규슈전력 종량전등B 2026년 11월 개정 단가로 한 달 전기요금을 계산해요.&quot; / 안내 &quot;연료비 등 조정 단가는 2026년 12월분 +1.94엔, 2027년 1월분 +0.94엔이에요. 달에 맞게 바꿔 넣으세요.&quot;</p>
+<h3>화면 입력 칸 4개 (실제 라벨 그대로)</h3>
+<div class="tbl"><table><thead><tr><th>입력 칸</th><th>힌트</th><th>기본값</th></tr></thead><tbody>
+<tr><td>한 달 사용량 (kWh)</td><td><code>검침표 숫자</code></td><td><strong>250</strong></td></tr>
+<tr><td>계약 암페어 (A)</td><td><code>10~60A, 30A가 흔해요</code></td><td><strong>30</strong></td></tr>
+<tr><td>연료비 등 조정 단가 (엔/kWh)</td><td><code>2026년 12월분 1.94, 2027년 1월분 0.94</code></td><td><strong>1.94</strong></td></tr>
+<tr><td>계좌이체 할인 여부</td><td><code>받으면 1, 아니면 0</code></td><td><strong>1</strong></td></tr>
+</tbody></table></div>
+<p><strong>「전기요금 계산하기」</strong>를 누르면 결과 카드가 나옵니다.</p>
+<ul>
+<li><strong>배지</strong>: <code>추정치</code></li>
+<li><strong>큰 금액</strong>: <code>월 약 ¥…</code></li>
+<li><strong>항목 카드</strong>:</li>
+<li><code>기본요금</code> — &quot;N A 계약 기준 (2026년 11월 1일 개정 단가)&quot;</li>
+<li><code>사용량 요금</code> — &quot;N kWh, 3단계 요금 (18.33 / 23.93 / 26.93엔)&quot;</li>
+<li><code>연료비 등 조정액</code> — 단가 × 사용량</li>
+<li><code>재생에너지 부과금</code> — &quot;2026년도 4.18엔/kWh&quot;와 계좌이체 할인 반영 여부</li>
+</ul>
+<h3>도구의 계산식</h3>
+<ul>
+<li><code>기본요금 = 계약 암페어 ÷ 10 × 441.69</code>(10~60A 범위에서 계산)</li>
+<li><code>사용량 요금 = min(kWh, 120) × 18.33 + (120 초과~300까지) × 23.93 + (300 초과) × 26.93</code></li>
+<li><code>합계 = 기본요금 + 사용량 요금 + 연료비 등 조정 단가 × kWh − 계좌이체 할인 55엔</code>(円未満切捨て) <code>+ 再エネ賦課金 4.18엔 × kWh</code>(円未満切捨て)</li>
+</ul>
+<h3>예시 재현 (도구 공식으로 검산, 30A·계좌이체 할인 적용)</h3>
+<div class="tbl"><table><thead><tr><th>입력</th><th>2026년 12월분 (조정 단가 1.94)</th><th>2027년 1월분 (조정 단가 0.94)</th></tr></thead><tbody>
+<tr><td>150kWh</td><td><strong>5,105엔</strong></td><td><strong>4,955엔</strong></td></tr>
+<tr><td>250kWh (기본값)</td><td><strong>8,110엔</strong></td><td><strong>7,860엔</strong></td></tr>
+<tr><td>350kWh</td><td><strong>11,265엔</strong></td><td><strong>10,915엔</strong></td></tr>
+</tbody></table></div>
+<h3>이 도구를 읽을 때 꼭 알아둘 것 — 한계</h3>
+<ol>
+<li><strong>燃料費等調整単価는 매월 바뀝니다.</strong> 청구 월에 맞는 단가를 직접 넣어야 합니다. 기본값은 2026년 12월분 +1.94엔입니다.</li>
+<li><strong>再エネ賦課金은 2026년도 4.18엔/kWh 고정</strong>입니다. 2027년 5월 검침분부터는 새 단가를 확인하세요.</li>
+<li><strong>九州電力 從量電灯B(規制料金) 기준</strong>입니다. 自由料金 플랜이나 다른 전력회사는 단가가 다릅니다.</li>
+<li>口座振替割引은 첫 달·최종 청구 등 대상이 아닌 경우가 있어, 할인 여부 입력으로 직접 조정해야 합니다.</li>
+</ol>
+<h3>보조 도구 <code>/moving/</code> (일본 이사 비용 예상기)와 함께 보기</h3>
+<p>👉 <strong><a href="https://brother-jong.github.io/moving/">https://brother-jong.github.io/moving/</a></strong></p>
+<ul>
+<li>이사 때는 <strong>전기·가스·수도의 해지·개통 예약</strong>이 필요합니다. <code>/moving/</code>(이사 거리 km·짐 양(방 개수) 입력)은 기본 요금·거리 요금과 함께 &quot;할 일: 전출·전입 신고 … 전기·가스·수도 해지/개통 예약&quot;을 안내합니다. 이사 비용 전체는 10편(이사 비용 가이드)을 참고하세요.</li>
+<li>새 집의 契約電流(例: 30A)가 정해지면 이 글의 從量電灯B 표와 <code>/electricity/</code>로 월 전기요금을 예상해 볼 수 있습니다.</li>
+</ul>
+<h2>7. 주의점·면책 안내</h2>
+<ul>
+<li>이 글의 単価는 <strong>九州電力 従量電灯B(特定小売供給約款, 規制料金)·2026년 11월 1일 사용분부터</strong> 기준입니다. 自由料金(スマートファミリープラン 등)·他の電力会社·従量電灯A/C·低圧電力은 単価과 燃調 단가가 다릅니다. (근거: 九州電力「従量電灯B」위 / 九州電力「電気料金の仕組み」, <a href="https://customer.kyuden.co.jp/ja/electricity/system.html">https://customer.kyuden.co.jp/ja/electricity/system.html</a>)</li>
+<li><strong>燃料費等調整単価는 매월 바뀌고</strong>, 国の支援(2027년 1~3월분 할인)도 기간이 정해져 있습니다. 이후 달의 청구는 九州電力의 최신 발표를 확인하세요. (근거: 九州電力「燃料費調整制度」위 / 九州電力 press 위)</li>
+<li>이 글의 150/250/350kWh는 <strong>계산 예시</strong>입니다. 가구의 실제 사용량·계약 암페어는 검침표와 계약 내용으로 확인해야 하며, 평균적인 사용량을 단정하지 않습니다.</li>
+<li>이 글과 도구는 <strong>참고용 目安</strong>이며 계약·요금 자문이 아닙니다. 개별 계약은 九州電力 고객센터·契約内容로 확인하세요.</li>
+</ul>
+<h2>자주 묻는 질문</h2>
+<p><strong>Q1. 九州電力 從量電灯B는 어떻게 계산되나요?</strong> <strong>基本料金(계약 암페어별) + 電力量料金(最初 120kWh까지 18.33엔, 121~300kWh 23.93엔, 301kWh 이상 26.93엔) ± 燃料費等調整額(2026년 12월분 +1.94엔/kWh, 2027년 1월분 +0.94엔/kWh) − 口座振替割引 55엔 + 再エネ賦課金(2026년도 4.18엔/kWh)</strong>입니다. 30A·250kWh·口座振替割引 적용이면 2026년 12월분 <strong>8,110엔</strong>, 2027년 1월분 <strong>7,860엔</strong>입니다. (근거: 九州電力「従量電灯B」, <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a> / 九州電力「2026年12月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261029-1.html">https://www.kyuden.co.jp/press/2026/h261029-1.html</a> / 九州電力「2027年1月分電気料金の燃料費等調整単価」, <a href="https://www.kyuden.co.jp/press/2026/h261127c-1.html">https://www.kyuden.co.jp/press/2026/h261127c-1.html</a>)</p>
+<p><strong>Q2. 2026년 11월부터 전기요금이 오른 건가요? 얼마나 오르나요?</strong> 2026년 11월 1일 사용분부터 託送料金 見直し가 반영돼 基本料金·電力量料金이 바뀌었습니다. 基本料金 30A는 948.72엔 → <strong>1,325.07엔</strong>, 10A는 316.24엔 → <strong>441.69엔</strong>으로 올랐고, 電力量料金은 18.37→18.33엔 등 소폭 내렸습니다. 九州電力 참고(30A·250kWh 모델)로는 旧 6,876엔 → 新 7,243엔(+367엔)입니다(10월분 燃調·국가 지원 포함 기준). (근거: 九州電力「託送料金見直しを反映した新たな電気料金単価を設定します」, <a href="https://www.kyuden.co.jp/press/2026/h260928-1.html">https://www.kyuden.co.jp/press/2026/h260928-1.html</a> / 九州電力「従量電灯B」, <a href="https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html">https://customer.kyuden.co.jp/ja/electricity/home-plan/jyuryo-b.html</a>)</p>
+<p><strong>Q3. 연료비 조정액과 재생에너지 부과금은 얼마인가요?</strong> 2026년 12월분 燃料費等調整単価는 <strong>+1.94엔/kWh</strong>(燃料費調整 1.86 + 離島ユニバーサル 0.08)이고, 2027년 1월분은 국가 「電気・ガス料金支援」 할인 −1.00엔/kWh가 반영돼 <strong>+0.94엔/kWh</strong>입니다(2027년 2~3월분 할인은 −4.50엔/kWh). 再エネ賦課金은 2026년도(2026년 5월 검침분~2027년 4월 검침분) <strong>4.18엔/kWh</strong>입니다. 250kWh면 12월분 燃調 485엔·再エネ 1,045엔입니다. (근거: 九州電力「燃料費調整制度」, <a href="https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html">https://customer.kyuden.co.jp/ja/electricity/system/adjustment.html</a> / 九州電力 press 2026-10-29·2026-11-27 / 経済産業省「2026年度の賦課金単価」, <a href="https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html">https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html</a> / 九州電力「再生可能エネルギー発電促進賦課金」, <a href="https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html">https://customer.kyuden.co.jp/ja/electricity/fit/imposition.html</a>)</p>
+</article></main></body></html>

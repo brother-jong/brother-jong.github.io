@@ -1,22 +1,27 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 전기요금을 사용량으로 대략 계산하는 무료 계산기"><meta property="og:description" content="일본 전기요금을 사용량으로 대략 계산하는 무료 계산기"><meta property="og:type" content="website"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일본 전기요금 계산기</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 6px}.sub{color:#5b657a;margin:0 0 18px;line-height:1.55}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 28px #1b2a4a12}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-size:13px;font-weight:700;color:#3d4a63;display:block}small{display:block;font-weight:400;color:#7a8499;margin-top:2px}input,select{width:100%;margin-top:6px;padding:12px;border:1px solid #ccd5e6;border-radius:11px;font-size:17px;background:#fbfcff}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:#2457e6;color:#fff;width:100%;margin-top:14px}.total{font-size:32px;font-weight:900}.badge{display:inline-block;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}.ok{background:#e6f7ec;color:#14743c}.warn{background:#fff3d6;color:#8a5a00}.bad{background:#ffe7e7;color:#b42318}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0f7}.item p{margin:3px 0 0;color:#68738a;font-size:13px;line-height:1.45}.amt{white-space:nowrap;font-weight:800}.note{font-size:12px;color:#7a8499;line-height:1.6}.slot{border:1.5px dashed #c6cfe2;border-radius:12px;padding:14px;color:#7a8499;text-align:center;font-size:13px}textarea{width:100%;min-height:130px;border:1px solid #ccd5e6;border-radius:12px;padding:12px;font:inherit;line-height:1.6;background:#fbfcff}.ghost{background:#edf1fb;color:#2457e6}</style></head><body><main><h1>일본 전기요금 계산기</h1><p class="sub">사용량으로 한 달 전기요금을 대략 계산해요.</p><section class="card"><div class="grid" id="fields"></div><button class="primary" onclick="calc()">전기요금 계산하기</button><p class="note">규슈전력 종량전등B 기준 대략치예요. 연료비 조정액은 시기마다 달라요.</p></section>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="description" content="일본 전기요금을 사용량으로 대략 계산하는 무료 계산기"><meta property="og:description" content="일본 전기요금을 사용량으로 대략 계산하는 무료 계산기"><meta property="og:type" content="website"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일본 전기요금 계산기</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#f4f6fb;color:#172033}main{max-width:760px;margin:auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.25;margin:12px 0 6px}.sub{color:#5b657a;margin:0 0 18px;line-height:1.55}.card{background:#fff;border:1px solid #e2e7f2;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 8px 28px #1b2a4a12}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.grid{grid-template-columns:1fr}}label{font-size:13px;font-weight:700;color:#3d4a63;display:block}small{display:block;font-weight:400;color:#7a8499;margin-top:2px}input,select{width:100%;margin-top:6px;padding:12px;border:1px solid #ccd5e6;border-radius:11px;font-size:17px;background:#fbfcff}button{border:0;border-radius:12px;padding:13px 16px;font-weight:800;font-size:15px;cursor:pointer}.primary{background:#2457e6;color:#fff;width:100%;margin-top:14px}.total{font-size:32px;font-weight:900}.badge{display:inline-block;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}.ok{background:#e6f7ec;color:#14743c}.warn{background:#fff3d6;color:#8a5a00}.bad{background:#ffe7e7;color:#b42318}.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0f7}.item p{margin:3px 0 0;color:#68738a;font-size:13px;line-height:1.45}.amt{white-space:nowrap;font-weight:800}.note{font-size:12px;color:#7a8499;line-height:1.6}.slot{border:1.5px dashed #c6cfe2;border-radius:12px;padding:14px;color:#7a8499;text-align:center;font-size:13px}textarea{width:100%;min-height:130px;border:1px solid #ccd5e6;border-radius:12px;padding:12px;font:inherit;line-height:1.6;background:#fbfcff}.ghost{background:#edf1fb;color:#2457e6}</style></head><body><main><h1>일본 전기요금 계산기</h1><p class="sub">규슈전력 종량전등B 2026년 11월 개정 단가로 한 달 전기요금을 계산해요.</p><section class="card"><div class="grid" id="fields"></div><button class="primary" onclick="calc()">전기요금 계산하기</button><p class="note">연료비 등 조정 단가는 2026년 12월분 +1.94엔, 2027년 1월분 +0.94엔이에요. 달에 맞게 바꿔 넣으세요.</p></section>
 <section class="card" id="result" hidden><div id="verdict"></div><div class="total" id="total"></div><div id="items"></div></section>
-<section class="card"><h2>일본 생활 준비</h2><div class="slot">제휴 링크 자리 (가전 · 생활용품) — 반응 확인 후 연결 예정</div></section></main><script>const F=[["kwh","한 달 사용량 (kWh)","검침표 숫자",250],["amp","계약 암페어 (A)","30A가 흔해요",30]];
+<section class="card"><h2>일본 생활 준비</h2><div class="slot">제휴 링크 자리 (가전 · 생활용품) — 반응 확인 후 연결 예정</div></section></main><script>const F=[["kwh","한 달 사용량 (kWh)","검침표 숫자",250],["amp","계약 암페어 (A)","10~60A, 30A가 흔해요",30],["fuel","연료비 등 조정 단가 (엔/kWh)","2026년 12월분 1.94, 2027년 1월분 0.94",1.94],["discount","계좌이체 할인 여부","받으면 1, 아니면 0",1]];
 const $=id=>document.getElementById(id);
-$("fields").innerHTML=F.map(([id,l,h,v])=>`<label>${l}<small>${h}</small><input id="${id}" type="number" inputmode="numeric" min="0" value="${v}"></label>`).join("");
+$("fields").innerHTML=F.map(([id,l,h,v])=>`<label>${l}<small>${h}</small><input id="${id}" type="number" inputmode="decimal" min="0" step="any" value="${v}"></label>`).join("");
 const yen=n=>"¥"+Math.round(n).toLocaleString("ja-JP");
-function calc(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));
-const basic=v.amp/10*316.24;
-let usage=0;const k=v.kwh;
-usage+=Math.min(k,120)*17.46;
-if(k>120)usage+=Math.min(k-120,180)*23.06;
-if(k>300)usage+=(k-300)*26.06;
-const total=basic+usage;
-$("result").hidden=false;
-$("verdict").innerHTML='<span class="badge warn">추정치</span>';
-$("total").textContent="월 약 "+yen(total);
-$("items").innerHTML=[
-["기본요금",yen(basic),v.amp+"A 계약 기준"],
-["사용량 요금",yen(usage),k+"kWh, 3단계 요금"],
-["절약 팁","암페어 낮추기","동시에 안 쓰는 집이면 20A로 낮춰 기본요금을 줄일 수 있어요."]]
-.map(([n,a,m])=>`<div class="item"><div><b>${n}</b><p>${m}</p></div><div class="amt">${a}</div></div>`).join("");
-$("result").scrollIntoView({behavior:"smooth"});}</script></body></html>
+function vals(){const v={};F.forEach(([id])=>v[id]=Math.max(0,+$(id).value||0));return v;}
+function show(badge,total,items){$("result").hidden=false;$("verdict").innerHTML=badge;$("total").textContent=total;$("items").innerHTML=items.map(([n,a,m])=>`<div class="item"><div><b>${n}</b><p>${m}</p></div><div class="amt">${a}</div></div>`).join("");$("result").scrollIntoView({behavior:"smooth"});}
+function calc(){const v=vals();const k=v.kwh;
+const amp=Math.min(60,Math.max(10,v.amp));
+const basic=amp/10*441.69;
+let usage=Math.min(k,120)*18.33;
+if(k>120)usage+=Math.min(k-120,180)*23.93;
+if(k>300)usage+=(k-300)*26.93;
+const fuel=v.fuel*k;
+const discount=v.discount>=1&&k>0?55:0;
+let subtotal;
+if(k===0)subtotal=Math.floor(basic/2);
+else subtotal=Math.max(397.58,Math.floor(basic+usage+fuel-discount));
+const renew=Math.floor(4.18*k);
+const total=Math.floor(subtotal)+renew;
+show('<span class="badge warn">추정치</span>',"월 약 "+yen(total),[
+["기본요금",yen(basic),amp+"A 계약 기준 (2026년 11월 1일 개정 단가)"],
+["사용량 요금",yen(usage),k+"kWh, 3단계 요금 (18.33 / 23.93 / 26.93엔)"],
+["연료비 등 조정액",yen(fuel),v.fuel+"엔/kWh × "+k+"kWh"],
+["재생에너지 부과금",yen(renew),"2026년도 4.18엔/kWh"+(discount?" · 계좌이체 할인 −55엔 반영":"")]]);}
+</script></body></html>
